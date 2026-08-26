@@ -167,7 +167,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Author / portfolio
 
-Replace the placeholder links below with your public profiles before publishing:
+Public repository and local demo links:
 
-- GitHub: `https://github.com/<your-username>/themis-vn-graphrag`
-- CV: add the repository URL next to this project under **Projects**.
+- GitHub: [tuantruong1607/themis-vn-graphrag](https://github.com/tuantruong1607/themis-vn-graphrag)
+- CV: `Themis VietLegal GraphRAG` — [GitHub](https://github.com/tuantruong1607/themis-vn-graphrag)
