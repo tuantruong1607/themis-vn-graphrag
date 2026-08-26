@@ -17,11 +17,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy source code and data assets
 COPY app/ ./app/
-COPY data/ ./data/
+RUN mkdir -p data/processed data/raw data/sessions data/cache
 COPY evaluation/ ./evaluation/
 COPY ingestion/ ./ingestion/
 COPY pyproject.toml .
 
 EXPOSE 8000
 
-CMD ["uvicorn", "app.server:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn app.server:app --host 0.0.0.0 --port ${PORT:-8000}"]

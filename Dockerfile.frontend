@@ -28,4 +28,4 @@ COPY --from=builder /app/public ./public
 
 EXPOSE 3005
 
-CMD ["npm", "run", "start"]
+CMD ["sh", "-c", "node_modules/.bin/next start -p ${PORT:-3005}"]
