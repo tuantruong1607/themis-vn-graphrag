@@ -1,0 +1,1 @@
+"""VietLegal GraphRAG application package."""

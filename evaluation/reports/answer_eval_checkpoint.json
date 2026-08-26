@@ -1,0 +1,1242 @@
+[
+  {
+    "row_id": 2,
+    "question": "Sự khác biệt cơ bản về tính chất áp dụng giữa quy chuẩn kỹ thuật môi trường và tiêu chuẩn môi trường là gì?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306",
+      "sha256:0ebba54e7cc4026d46cdaf5c3ff6810590a1ba4061bf5bf990220ed578d2a353"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Dựa trên thông tin từ BẰNG CHỨNG PHÁP LÝ, quy chuẩn kỹ thuật môi trường là quy định bắt buộc áp dụng mức giới hạn của thông số về chất lượng môi trường, hàm lượng của chất ô nhiễm có trong nguyên liệu, nhiên liệu, vật liệu, thiết bị, sản phẩm, hàng hóa, chất thải, và các yêu cầu kỹ thuật và quản lý được cơ quan nhà nước có thẩm quyền ban hành theo quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật [evidence_id: sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306].\n\nTrong khi đó, tiêu chuẩn môi trường thường không mang tính chất bắt buộc mà có thể được áp dụng một cách tự nguyện hoặc theo yêu cầu của các bên liên quan. Tiêu chuẩn môi trường thường chỉ định các yêu cầu về chất lượng mà không nhất thiết phải có mức giới hạn cụ thể như quy chuẩn kỹ thuật môi trường.\n\nDo đó, sự khác biệt cơ bản giữa quy chuẩn kỹ thuật môi trường và tiêu chuẩn môi trường nằm ở tính chất bắt buộc của quy chuẩn so với tính chất không bắt buộc của tiêu chuẩn.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "citation_f1": 0.6667
+    },
+    "latency_ms": 16799
+  },
+  {
+    "row_id": 16,
+    "question": "Theo quy định tại Điều 16, khu vực ô nhiễm môi trường đất được phân loại dựa trên những tiêu chí nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:ef9eba21a13f294b711592bdb143f066b19a56ecaf15ceaedea09ab451f9595e"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Theo quy định tại Điều 20 của Luật Bảo vệ môi trường 2020, khu vực ô nhiễm môi trường đất được phân loại dựa trên các tiêu chí sau: nguồn gây ô nhiễm, khả năng lan truyền, và đối tượng chịu tác động [evidence_id: sha256:ef9eba21a13f294b711592bdb143f066b19a56ecaf15ceaedea09ab451f9595e].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:ef9eba21a13f294b711592bdb143f066b19a56ecaf15ceaedea09ab451f9595e"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 14331
+  },
+  {
+    "row_id": 18,
+    "question": "Theo Điều 20, di sản thiên nhiên bao gồm những loại hình nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:d350f4ea2264f99a621b9fc834619c3f311efb4f281dad1219dbeaa8d64c40dc"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 8083
+  },
+  {
+    "row_id": 20,
+    "question": "Chiến lược bảo vệ môi trường quốc gia được xây dựng cho giai đoạn bao nhiêu năm và kịch bản biến đổi khí hậu là căn cứ để lập loại quy hoạch nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:002a6e75e32334025dc8c908a421c57c8f23a1a693b3040a7b1fa591b38c4a0c",
+      "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Chiến lược bảo vệ môi trường quốc gia được xây dựng cho giai đoạn 10 năm, tầm nhìn 30 năm [evidence_id: sha256:002a6e75e32334025dc8c908a421c57c8f23a1a693b3040a7b1fa591b38c4a0c]. Kịch bản biến đổi khí hậu là một trong các căn cứ để lập Quy hoạch bảo vệ môi trường quốc gia [evidence_id: sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:002a6e75e32334025dc8c908a421c57c8f23a1a693b3040a7b1fa591b38c4a0c",
+      "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 9664
+  },
+  {
+    "row_id": 24,
+    "question": "Dựa trên tiêu chí về môi trường, dự án đầu tư được phân chia thành bao nhiêu nhóm?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:61b000d8f6dc9c1589cb47f4c5973c5f0104cd054addbeab6602192ee72553b4"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Dựa trên tiêu chí về môi trường, dự án đầu tư được phân chia thành bốn nhóm, bao gồm nhóm I, II, III và IV [evidence_id: sha256:61b000d8f6dc9c1589cb47f4c5973c5f0104cd054addbeab6602192ee72553b4]. \n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:61b000d8f6dc9c1589cb47f4c5973c5f0104cd054addbeab6602192ee72553b4"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 10291
+  },
+  {
+    "row_id": 29,
+    "question": "Quy trình chi tiết để Bộ Tài nguyên và Môi trường thẩm định báo cáo đánh giá tác động môi trường gồm bao nhiêu bước?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Thông tin trong các bằng chứng pháp lý không cung cấp chi tiết về quy trình cụ thể để Bộ Tài nguyên và Môi trường thẩm định báo cáo đánh giá tác động môi trường, bao gồm số bước trong quy trình này. Do đó, tôi không thể cung cấp câu trả lời cho câu hỏi của bạn.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:4df2ce4e0a475483fd7f4effe9f1dab5e4e956e8d47e0ba6b7d799c6968a5976"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 8632
+  },
+  {
+    "row_id": 40,
+    "question": "Khi có sự thay đổi chủ dự án đầu tư và dự án này có thay đổi về công nghệ sản xuất làm tăng tác động xấu đến môi trường trước khi vận hành, chủ dự án mới cần thực hiện những trách nhiệm gì?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:ce22497687f06b69e24706165534f89bcd3c0e3cdc0a788dd67f7f5f8f4ff64e",
+      "sha256:a133cf4a8ee1bc5a42f05f9ba84d1126552fd2fede98e31ac91c45e3903b1074"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 19831
+  },
+  {
+    "row_id": 42,
+    "question": "Cơ quan nào có thẩm quyền cấp giấy phép môi trường cho cơ sở có nhập khẩu phế liệu từ nước ngoài và dự án này cần có những phương án xử lý cụ thể gì?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+      "sha256:04ddc6b14782b12826fdb0fe557297a378f5ae0de083b4433e86761b0ef5b43e"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Cơ quan có thẩm quyền cấp giấy phép môi trường cho cơ sở có nhập khẩu phế liệu từ nước ngoài là cơ quan quản lý nhà nước có thẩm quyền, theo quy định tại Điều 1 của Luật Bảo vệ môi trường 2020. Cụ thể, Giấy phép môi trường là văn bản do cơ quan này cấp cho tổ chức, cá nhân có hoạt động sản xuất, kinh doanh, dịch vụ được phép xả chất thải ra môi trường, quản lý chất thải, nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất kèm theo yêu cầu, điều kiện về bảo vệ môi trường theo quy định của pháp luật [evidence_id: sha256:53b09559c6e351efe61473df144880be34834392e08652f56f3f35613dc7ca3f].\n\nĐối với dự án có nhập khẩu phế liệu từ nước ngoài, trước khi kết thúc vận hành thử nghiệm 45 ngày, chủ dự án đầu tư phải gửi báo cáo kết quả vận hành thử nghiệm đến cơ quan có thẩm quyền cấp giấy phép môi trường của dự án [evidence_id: sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf]. \n\nNgoài ra, việc áp dụng quy chuẩn kỹ thuật môi trường về quản lý phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất cũng phải đảm bảo rằng quy chuẩn này là một trong các căn cứ để thông quan lô hàng phế liệu nhập khẩu. Nếu không đáp ứng yêu cầu, phải tái xuất theo quy định của pháp luật [evidence_id: sha256:c349b9690eac3927658adc02f7be133e1fc812457cf129eb98e5ee3fd138c8da].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+      "sha256:53b09559c6e351efe61473df144880be34834392e08652f56f3f35613dc7ca3f",
+      "sha256:c349b9690eac3927658adc02f7be133e1fc812457cf129eb98e5ee3fd138c8da"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10036
+  },
+  {
+    "row_id": 45,
+    "question": "Mức phí cụ thể mà chủ dự án đầu tư phải nộp để được Ủy ban nhân dân cấp huyện cấp giấy phép môi trường là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:8fca599c9cb7af9626c5f56989c39a2c8878b88b24424042221f194838e0fd63"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Dựa trên thông tin từ Bằng chứng pháp lý, không có mức phí cụ thể nào được nêu rõ cho việc cấp giấy phép môi trường từ Ủy ban nhân dân cấp huyện. Tuy nhiên, theo Điều 45 của Luật Bảo vệ môi trường 2020, chủ dự án đầu tư có trách nhiệm nộp phí thẩm định cấp, cấp lại, điều chỉnh giấy phép môi trường, và Bộ trưởng Bộ Tài chính sẽ quy định chế độ thu, nộp, quản lý và sử dụng phí này [evidence_id: sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db].\n\nDo đó, để biết mức phí cụ thể, bạn cần tham khảo các quy định của Bộ Tài chính hoặc các văn bản hướng dẫn liên quan.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 11988
+  },
+  {
+    "row_id": 46,
+    "question": "Đối với dự án đầu tư thực hiện theo nhiều giai đoạn và có nhiều hạng mục phát sinh chất thải, việc cấp và tích hợp giấy phép môi trường được thực hiện như thế nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Đối với dự án đầu tư thực hiện theo nhiều giai đoạn và có nhiều hạng mục phát sinh chất thải, giấy phép môi trường có thể được cấp cho từng giai đoạn, công trình, hạng mục công trình. Giấy phép môi trường được cấp sau sẽ tích hợp nội dung của giấy phép môi trường đã được cấp trước đó mà vẫn còn hiệu lực. Điều này đảm bảo rằng tất cả các giai đoạn và hạng mục đều tuân thủ các quy định về bảo vệ môi trường [evidence_id: sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 8599
+  },
+  {
+    "row_id": 53,
+    "question": "Mức phí cụ thể mà chủ dự án đầu tư phải nộp khi thực hiện thẩm định cấp lại giấy phép môi trường được quy định là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:9e8b7a5f25f9eccbcbb6d30cef5b10404b20abc48c7cd2be1cc32586999d5770"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Thông tin về mức phí cụ thể mà chủ dự án đầu tư phải nộp khi thực hiện thẩm định cấp lại giấy phép môi trường không được nêu rõ trong các bằng chứng pháp lý đã cung cấp. Bằng chứng chỉ đề cập đến trách nhiệm nộp phí thẩm định mà không chỉ rõ mức phí cụ thể. \n\nCụ thể, theo Bằng chứng 2, Điều 45 quy định rằng \"Chủ dự án đầu tư, cơ sở có trách nhiệm nộp phí thẩm định cấp, cấp lại, điều chỉnh giấy phép môi trường\" nhưng không nêu rõ mức phí cụ thể [evidence_id: sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 11482
+  },
+  {
+    "row_id": 65,
+    "question": "Mức đóng góp tài chính cụ thể bằng tiền mặt là bao nhiêu đối với mỗi đơn vị sản phẩm bao bì nhựa được quy định tại Điều 54?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:af3f8133db57db6baf279658b8d390e78aac138b4f52e3f6ff78ee714fc4ec48"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 7810
+  },
+  {
+    "row_id": 68,
+    "question": "Ủy ban nhân dân cấp tỉnh có trách nhiệm gì đối với các cơ sở gây ô nhiễm môi trường nghiêm trọng và kéo dài tại làng nghề?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Ủy ban nhân dân cấp tỉnh có trách nhiệm di dời các cơ sở gây ô nhiễm môi trường nghiêm trọng, gây ô nhiễm môi trường kéo dài ra khỏi khu dân cư, làng nghề. Điều này được quy định rõ trong Luật Bảo vệ môi trường 2020, cụ thể tại Điều 82, Khoản 6 [evidence_id: sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6404
+  },
+  {
+    "row_id": 70,
+    "question": "Cơ quan nào có thẩm quyền ban hành tiêu chí về bảo vệ môi trường trong xây dựng và phát triển nông thôn?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:6067d67849e49a8cb0a541e504e9f7b2041a6cce44ea300f8f14bc1c8fd2efc1"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Cơ quan có thẩm quyền ban hành tiêu chí về bảo vệ môi trường trong xây dựng và phát triển nông thôn là Thủ tướng Chính phủ. Điều này được quy định tại Khoản 1, Điều 84 của Luật Bảo vệ môi trường 2020, trong đó nêu rõ rằng \"Thủ tướng Chính phủ ban hành tiêu chí về bảo vệ môi trường trong xây dựng và phát triển nông thôn\" [evidence_id: sha256:6067d67849e49a8cb0a541e504e9f7b2041a6cce44ea300f8f14bc1c8fd2efc1].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:6067d67849e49a8cb0a541e504e9f7b2041a6cce44ea300f8f14bc1c8fd2efc1"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 8918
+  },
+  {
+    "row_id": 74,
+    "question": "Việc quản lý bùn nạo vét từ kênh mương và xác vật nuôi chết do dịch bệnh được quy định như thế nào, và cơ quan nào có trách nhiệm chỉ đạo quản lý bùn này?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:1470eb328f5d09c5bf07283c7470a4bc2a51beac172a396716fc6674c3c38377",
+      "sha256:1557620139b152ea14bdd34b3718c44f9caf2da667bed904aabea2420b258aa2"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Việc quản lý bùn nạo vét từ kênh, mương, công trình thủy lợi phải được thu gom, tái sử dụng, tái chế và quản lý theo quy định của pháp luật. Đối với xác vật nuôi bị chết do dịch bệnh, chúng phải được thu gom và xử lý theo quy định của pháp luật về quản lý chất thải nguy hại và vệ sinh phòng bệnh [evidence_id: sha256:1470eb328f5d09c5bf07283c7470a4bc2a51beac172a396716fc6674c3c38377].\n\nCơ quan có trách nhiệm chỉ đạo quản lý bùn nạo vét và xác vật nuôi chết do dịch bệnh là Ủy ban nhân dân cấp huyện, theo quy định về tổ chức quản lý các nguồn thải và kiểm soát ô nhiễm môi trường trên địa bàn [evidence_id: sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0",
+      "sha256:1470eb328f5d09c5bf07283c7470a4bc2a51beac172a396716fc6674c3c38377"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 0.5,
+      "citation_recall": 0.5,
+      "citation_f1": 0.5
+    },
+    "latency_ms": 13630
+  },
+  {
+    "row_id": 77,
+    "question": "Khoảng cách tối thiểu tính bằng mét từ khu mai táng đến khu dân cư được quy định cụ thể là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:f1bf0d4cc119fb47cb0ab633e7141fe1e30ca34debeb44933d55ee78213bc2a4"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6326
+  },
+  {
+    "row_id": 78,
+    "question": "Trong hoạt động xây dựng, Nhà nước khuyến khích sử dụng những loại vật liệu nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:68f8e8e1a0fe21cd08dcb3fc8d804835c3db16467fbe261dbffc861ce68986b0"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trong hoạt động xây dựng, Nhà nước khuyến khích sử dụng vật liệu không nung và vật liệu thân thiện với môi trường [evidence_id: sha256:68f8e8e1a0fe21cd08dcb3fc8d804835c3db16467fbe261dbffc861ce68986b0]. \n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:68f8e8e1a0fe21cd08dcb3fc8d804835c3db16467fbe261dbffc861ce68986b0"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12265
+  },
+  {
+    "row_id": 80,
+    "question": "Theo quy định về bảo vệ môi trường trong hoạt động giao thông vận tải, việc vận chuyển nguyên vật liệu và hàng hóa có nguy cơ gây ô nhiễm cần tuân thủ những yêu cầu kỹ thuật gì?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:e3a5121f623d8dad2de0d97d814f4e5825fd7c147ae05944f414b03a130ec60e",
+      "sha256:cb209cbd1a551a488381de778b1ce00cb853eee7e85c92108852fb2e5d45483c"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Theo quy định về bảo vệ môi trường trong hoạt động giao thông vận tải, việc vận chuyển nguyên vật liệu và hàng hóa có nguy cơ gây ô nhiễm cần tuân thủ các yêu cầu kỹ thuật sau:\n\n1. Việc vận chuyển phải được thực hiện bằng thiết bị, phương tiện chuyên dụng.\n2. Thiết bị và phương tiện chuyên dụng phải bảo đảm không rò rỉ, phát tán ra môi trường.\n\nCác yêu cầu này được quy định tại Điều 95 của Luật Bảo vệ môi trường 2020 [evidence_id: sha256:cb209cbd1a551a488381de778b1ce00cb853eee7e85c92108852fb2e5d45483c].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:cb209cbd1a551a488381de778b1ce00cb853eee7e85c92108852fb2e5d45483c"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "citation_f1": 0.6667
+    },
+    "latency_ms": 9682
+  },
+  {
+    "row_id": 86,
+    "question": "Cơ quan nào có trách nhiệm chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ để hướng dẫn và tổ chức thực hiện các yêu cầu về bảo vệ môi trường trong quản lý chất ô nhiễm khó phân hủy?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:5275ec9c7e8b1640ce3b3c70307c08627a2233ddf0080f24b4946e45bd8b4f98"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 9338
+  },
+  {
+    "row_id": 102,
+    "question": "Phương tiện vận chuyển chất thải rắn công nghiệp thông thường phải xử lý cần đáp ứng những yêu cầu gì về thiết bị và vận hành?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Phương tiện vận chuyển chất thải rắn công nghiệp thông thường phải xử lý cần đáp ứng các yêu cầu sau:\n\n1. **Thiết bị định vị**: Phương tiện vận chuyển phải có thiết bị định vị đáp ứng yêu cầu kỹ thuật, hoạt động theo tuyến đường và thời gian quy định của Ủy ban nhân dân cấp tỉnh [evidence_id: sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68].\n\n2. **Biên bản bàn giao**: Cần sử dụng biên bản bàn giao chất thải rắn công nghiệp thông thường đối với mỗi lần nhận chuyển giao [evidence_id: sha256:f6a856b54f27be00ed048fab81daebfb0c2f331bf423ba7a67025d9daf3ce8b9].\n\n3. **Nhật ký vận hành**: Phải lập nhật ký vận hành các hệ thống, phương tiện, thiết bị xử lý bao gồm sơ chế, tái sử dụng, tái chế, đồng xử lý, thu hồi năng lượng chất thải rắn công nghiệp thông thường [evidence_id: sha256:f6a856b54f27be00ed048fab81daebfb0c2f331bf423ba7a67025d9daf3ce8b9].\n\n4. **Sổ theo dõi**: Cần có sổ theo dõi số lượng các sản phẩm tái chế hoặc thu hồi từ chất thải rắn công nghiệp thông thường (nếu có) [evidence_id: sha256:f6a856b54f27be00ed048fab81daebfb0c2f331bf423ba7a67025d9daf3ce8b9].\n\nTóm lại, phương tiện vận chuyển phải được trang bị thiết bị định vị, có biên bản bàn giao, nhật ký vận hành và sổ theo dõi để đảm bảo tuân thủ các quy định về quản lý chất thải.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68",
+      "sha256:f6a856b54f27be00ed048fab81daebfb0c2f331bf423ba7a67025d9daf3ce8b9"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "citation_f1": 0.6667
+    },
+    "latency_ms": 14748
+  },
+  {
+    "row_id": 119,
+    "question": "Các nội dung chính của hoạt động bảo vệ tầng ô-dôn là gì và cơ quan nào chịu trách nhiệm chủ trì trình Thủ tướng Chính phủ ban hành Kế hoạch quốc gia quản lý các chất làm suy giảm tầng ô-dôn?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19",
+      "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Các nội dung chính của hoạt động bảo vệ tầng ô-dôn bao gồm:\n\n1. Quản lý hoạt động sản xuất, xuất khẩu, nhập khẩu, tiêu thụ và loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát trong khuôn khổ điều ước quốc tế về bảo vệ tầng ô-dôn mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.\n2. Thực hiện việc thu gom, tái chế, tái sử dụng hoặc tiêu hủy các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát thuộc điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên về bảo vệ tầng ô-dôn trong thiết bị có các chất này khi không còn sử dụng.\n3. Phát triển và ứng dụng công nghệ, thiết bị sử dụng các chất không làm suy giảm tầng ô-dôn, chất thân thiện khí hậu [evidence_id: sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19].\n\nCơ quan chịu trách nhiệm chủ trì trình Thủ tướng Chính phủ ban hành Kế hoạch quốc gia quản lý các chất làm suy giảm tầng ô-dôn là Bộ Tài nguyên và Môi trường [evidence_id: sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+      "sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 15219
+  },
+  {
+    "row_id": 121,
+    "question": "Mức hỗ trợ tài chính cụ thể bằng tiền mặt cho các cơ sở sản xuất thực hiện chuyển đổi công nghệ bảo vệ tầng ô-dôn là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:6e57a66a59a496ca04a43f348b9a897ba1d6bde0ab60614d74dc72bf33768f98"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 10546
+  },
+  {
+    "row_id": 140,
+    "question": "Bộ Tài nguyên và Môi trường có trách nhiệm gì trong việc quản lý số liệu quan trắc môi trường theo quy định?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:b6b9ca697d7ecb98ca36c2fbadda2c6790013dcb6089f40296970cb049c2ed36"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Bộ Tài nguyên và Môi trường có trách nhiệm quản lý số liệu quan trắc môi trường quốc gia, xây dựng cơ sở dữ liệu về quan trắc môi trường trong hệ thống thông tin, cơ sở dữ liệu môi trường quốc gia. Bộ cũng có nhiệm vụ tích hợp các dữ liệu quan trắc môi trường của các Bộ, cơ quan ngang Bộ và địa phương, công bố thông tin về chất lượng môi trường quốc gia, đồng thời hướng dẫn chuyên môn, nghiệp vụ và hỗ trợ kỹ thuật quản lý số liệu quan trắc môi trường của địa phương [evidence_id: sha256:b6b9ca697d7ecb98ca36c2fbadda2c6790013dcb6089f40296970cb049c2ed36].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:b6b9ca697d7ecb98ca36c2fbadda2c6790013dcb6089f40296970cb049c2ed36"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 9354
+  },
+  {
+    "row_id": 141,
+    "question": "Mức xử phạt hành chính cụ thể là bao nhiêu tiền đối với các dự án đầu tư không thực hiện quan trắc bụi và khí thải công nghiệp định kỳ?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+      "sha256:ee55f220926ede03c3fe42cc3193fed3fbdcb699ffac5137159717176b79fde7"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 7234
+  },
+  {
+    "row_id": 143,
+    "question": "Thời hạn cụ thể để Ủy ban nhân dân cấp tỉnh hoàn thành việc xây dựng cơ sở dữ liệu quan trắc môi trường là bao nhiêu ngày?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:35416ffbdb405eb0893cbe23e4012aab42e51d756738626b865661bfad7100f6"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6107
+  },
+  {
+    "row_id": 150,
+    "question": "Nội dung chính của báo cáo hiện trạng môi trường bao gồm những thành phần nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:562727e8394274cb3f3f828c26ea5c6b8904c72457b74f275afdbf904fb7f393"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Nội dung chính của báo cáo hiện trạng môi trường bao gồm các thành phần sau:\n\na) Tổng quan về tự nhiên, kinh tế, xã hội;  \nb) Các tác động môi trường;  \nc) Hiện trạng và diễn biến chất lượng môi trường;  \nd) Các vấn đề bức xúc về môi trường và nguyên nhân;  \nđ) Tác động của môi trường đối với kinh tế, xã hội;  \ne) Kết quả thực hiện chính sách, pháp luật và các hoạt động bảo vệ môi trường; hợp tác quốc tế về bảo vệ môi trường;  \ng) Dự báo thách thức về môi trường;  \nh) Phương hướng và giải pháp bảo vệ môi trường [evidence_id: sha256:562727e8394274cb3f3f828c26ea5c6b8904c72457b74f275afdbf904fb7f393].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:562727e8394274cb3f3f828c26ea5c6b8904c72457b74f275afdbf904fb7f393"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12406
+  },
+  {
+    "row_id": 152,
+    "question": "Việc phân cấp sự cố môi trường bao gồm các cấp nào và dựa trên căn cứ gì?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:8ee062ef508cfbed61534fdfc3c0eb254414d5f8a972bc5d2aa7e8d5df04cc8d"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Việc phân cấp sự cố môi trường bao gồm các cấp sau:\n\n1. **Sự cố môi trường cấp cơ sở**: Là sự cố môi trường có phạm vi ô nhiễm, suy thoái môi trường trong cơ sở sản xuất, kinh doanh, dịch vụ.\n2. **Sự cố môi trường cấp huyện**: Là sự cố môi trường vượt quá phạm vi sự cố cấp cơ sở và có phạm vi ô nhiễm, suy thoái môi trường trong địa bàn của một đơn vị hành chính cấp huyện.\n3. **Sự cố môi trường cấp tỉnh**: Là sự cố môi trường vượt quá phạm vi sự cố môi trường cấp huyện và có phạm vi ô nhiễm, suy thoái môi trường trong địa bàn của một đơn vị hành chính cấp tỉnh.\n4. **Sự cố môi trường cấp quốc gia**: Là sự cố môi trường có phạm vi ô nhiễm, suy thoái môi trường trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên hoặc có phạm vi ô nhiễm, suy thoái môi trường xuyên quốc gia.\n\nViệc phân cấp này được căn cứ vào phạm vi ô nhiễm, suy thoái môi trường tại thời điểm phát hiện sự cố để xác định cơ quan có trách nhiệm chỉ đạo ứng phó [evidence_id: sha256:8ee062ef508cfbed61534fdfc3c0eb254414d5f8a972bc5d2aa7e8d5df04cc8d].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:8ee062ef508cfbed61534fdfc3c0eb254414d5f8a972bc5d2aa7e8d5df04cc8d"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12223
+  },
+  {
+    "row_id": 154,
+    "question": "Nếu một sự cố môi trường xảy ra trên phạm vi của 03 đơn vị hành chính cấp tỉnh thì được phân loại là cấp gì và cơ quan nào có thẩm quyền ban hành kế hoạch ứng phó?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:b3410ab20edbb873a0796133f516353dab9deb95ff5c7421d1b8bc542644a42e",
+      "sha256:641af172540ccd05fc7de9c7da0f9d3f41004e1c90fe0e7ebb09e92c237af4c9"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 11730
+  },
+  {
+    "row_id": 158,
+    "question": "Ai có thẩm quyền chỉ định người chỉ huy và người phát ngôn về sự cố môi trường cấp quốc gia?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Chủ tịch Ủy ban quốc gia Ứng phó sự cố, thiên tai và Tìm kiếm Cứu nạn có thẩm quyền chỉ định người chỉ huy và người phát ngôn về sự cố môi trường cấp quốc gia. [evidence_id: sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf]\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 13047
+  },
+  {
+    "row_id": 160,
+    "question": "Thời hạn phê duyệt kế hoạch phục hồi môi trường đối với sự cố môi trường cấp huyện và cấp quốc gia được quy định khác nhau như thế nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:4c2b437122649d28ea6d5aa7b3cfafff69f1b326ce7ca1601f67df650a14542b",
+      "sha256:069b6bfb4f521d4c77ec5300d73f93056dfd0f23fcd1459f173a5888ef55364f"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Thời hạn phê duyệt kế hoạch phục hồi môi trường đối với sự cố môi trường cấp huyện và cấp quốc gia được quy định khác nhau như sau:\n\n- Đối với sự cố môi trường cấp quốc gia, Bộ Tài nguyên và Môi trường phải phê duyệt kế hoạch phục hồi môi trường trong thời hạn 90 ngày kể từ ngày công bố kết thúc giai đoạn tổ chức ứng phó sự cố môi trường [evidence_id: sha256:069b6bfb4f521d4c77ec5300d73f93056dfd0f23fcd1459f173a5888ef55364f].\n\n- Đối với sự cố môi trường cấp huyện, Ủy ban nhân dân cấp huyện phải phê duyệt kế hoạch phục hồi môi trường trong thời hạn 30 ngày kể từ ngày công bố kết thúc giai đoạn tổ chức ứng phó sự cố môi trường [evidence_id: sha256:4c2b437122649d28ea6d5aa7b3cfafff69f1b326ce7ca1601f67df650a14542b].\n\nNhư vậy, thời hạn phê duyệt kế hoạch phục hồi môi trường đối với sự cố môi trường cấp quốc gia là 90 ngày, trong khi đối với cấp huyện là 30 ngày.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:069b6bfb4f521d4c77ec5300d73f93056dfd0f23fcd1459f173a5888ef55364f",
+      "sha256:4c2b437122649d28ea6d5aa7b3cfafff69f1b326ce7ca1601f67df650a14542b"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 15291
+  },
+  {
+    "row_id": 168,
+    "question": "Khi giải quyết bồi thường thiệt hại về môi trường tại Tòa án, bên nào có trách nhiệm chứng minh mối quan hệ nhân quả giữa hành vi vi phạm và thiệt hại xảy ra?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Khi giải quyết bồi thường thiệt hại về môi trường tại Tòa án, tổ chức hoặc cá nhân vi phạm có trách nhiệm chứng minh mối quan hệ nhân quả giữa hành vi vi phạm pháp luật về môi trường và thiệt hại xảy ra. Cụ thể, theo quy định tại Điều 189 của Luật Bảo vệ môi trường 2020, việc chứng minh này thuộc trách nhiệm của tổ chức, cá nhân vi phạm, gây ô nhiễm về môi trường [evidence_id: sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 11318
+  },
+  {
+    "row_id": 176,
+    "question": "Theo Điều 142, kinh tế tuần hoàn được định nghĩa là gì?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:89ff118bbf7ed952f79ea2856992fb801ae145ba008e81809b6fea3612296382"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 7985
+  },
+  {
+    "row_id": 177,
+    "question": "Theo quy định tại Điều 142, mức phạt cụ thể đối với cơ sở kinh doanh không thiết lập hệ thống quản lý để giảm chất thải là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:df59f32362ae6ce95856f190b0dc686202cf31e3f2469adb621505daeded3a10"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6800
+  },
+  {
+    "row_id": 179,
+    "question": "Mức xử phạt hành chính cụ thể đối với việc giả mạo Nhãn sinh thái Việt Nam cho sản phẩm không thân thiện môi trường là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:826b1945095c7208a3a40b60c440fddcae0924d5cd9c15ddb2db5d2615a000f9"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6995
+  },
+  {
+    "row_id": 194,
+    "question": "Theo quy định tại Điều 165, cơ quan nào có trách nhiệm báo cáo Quốc hội hằng năm về công tác bảo vệ môi trường?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Theo quy định tại Điều 165 của Luật Bảo vệ môi trường 2020, cơ quan có trách nhiệm báo cáo Quốc hội hằng năm về công tác bảo vệ môi trường là Bộ Tài nguyên và Môi trường. Bộ này sẽ xây dựng báo cáo về công tác bảo vệ môi trường trên phạm vi cả nước và trình Chính phủ để báo cáo Quốc hội tại kỳ họp đầu tiên trong năm của Quốc hội [evidence_id: sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10040
+  },
+  {
+    "row_id": 196,
+    "question": "Trách nhiệm của cơ quan trong việc quản lý ngân sách và hợp tác quốc tế về bảo vệ môi trường được quy định như thế nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trách nhiệm của cơ quan trong việc quản lý ngân sách và hợp tác quốc tế về bảo vệ môi trường được quy định như sau:\n\n1. **Quản lý ngân sách**: Các Bộ, cơ quan ngang Bộ, và Ủy ban nhân dân cấp tỉnh có trách nhiệm tổng hợp để đề xuất phân bổ dự toán ngân sách nhà nước cho hoạt động bảo vệ môi trường. Họ cũng phải hướng dẫn việc thực hiện theo quy định của pháp luật về ngân sách nhà nước, cũng như thống kê, theo dõi và công bố nguồn chi cho bảo vệ môi trường [evidence_id: sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5].\n\n2. **Hợp tác quốc tế**: Cơ quan có trách nhiệm trình Chính phủ về việc tham gia tổ chức quốc tế, ký kết điều ước quốc tế, và thực hiện hội nhập cũng như hợp tác quốc tế về bảo vệ môi trường trong các lĩnh vực thuộc phạm vi quản lý [evidence_id: sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12577
+  },
+  {
+    "row_id": 200,
+    "question": "Cơ quan nào có trách nhiệm thực hiện các nhiệm vụ bảo vệ môi trường khác do Ủy ban nhân dân cấp huyện giao?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:747ef5f5d9df33289a62246e5ff2b87b9e082551835fd64093053c278685159b",
+      "sha256:a0e4f4797201adddc4eeb30aa5d67534f0921cece54481bfc52a20d5e804a721"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 8522
+  },
+  {
+    "row_id": 203,
+    "question": "Trong công tác quản lý nguồn thải và chất thải, chính quyền địa phương có những trách nhiệm cụ thể nào và phải chịu trách nhiệm trước cơ quan nào nếu để xảy ra ô nhiễm?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trong công tác quản lý nguồn thải và chất thải, chính quyền địa phương, cụ thể là Ủy ban nhân dân cấp huyện, có những trách nhiệm cụ thể như sau:\n\n1. Chỉ đạo, hướng dẫn, kiểm tra và tổ chức thực hiện kiểm soát nguồn ô nhiễm.\n2. Tiếp nhận đăng ký môi trường.\n3. Phòng ngừa và ứng phó sự cố môi trường trên địa bàn.\n4. Tổ chức quản lý các nguồn thải trên địa bàn theo phân công, phân cấp.\n5. Chịu trách nhiệm trước Ủy ban nhân dân cấp huyện về việc để xảy ra ô nhiễm môi trường trên địa bàn.\n6. Tổ chức theo dõi, giám sát, cảnh báo, quản lý chất lượng môi trường và quản lý chất thải trên địa bàn theo thẩm quyền hoặc theo phân cấp của Ủy ban nhân dân cấp huyện [evidence_id: sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0].\n\nDo đó, nếu để xảy ra ô nhiễm môi trường, chính quyền địa phương sẽ phải chịu trách nhiệm trước Ủy ban nhân dân cấp huyện.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 15641
+  },
+  {
+    "row_id": 219,
+    "question": "Mức xử phạt hành chính cụ thể đối với người đại diện theo pháp luật khi không thực hiện trách nhiệm trung thành với lợi ích của doanh nghiệp là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:eb49907a775df9f8ee201326af17961fd3bc88e27b4c10e1b002c352e858ffa4"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, nhưng trong bằng chứng pháp lý được cung cấp không có thông tin cụ thể về mức xử phạt hành chính đối với người đại diện theo pháp luật khi không thực hiện trách nhiệm trung thành với lợi ích của doanh nghiệp. Do đó, tôi không thể cung cấp thông tin về mức xử phạt này.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:eb49907a775df9f8ee201326af17961fd3bc88e27b4c10e1b002c352e858ffa4"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10660
+  },
+  {
+    "row_id": 223,
+    "question": "Trong trường hợp người đại diện theo ủy quyền vi phạm trách nhiệm, ai là người phải chịu trách nhiệm trước bên thứ ba và các hạn chế của chủ sở hữu đối với người đại diện có hiệu lực với bên thứ ba không?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:9892de1f6e77bad34d3a7d98fe96fcde4d3b715be022a01974866ddae4dd2a2c",
+      "sha256:2f4102acb830398176fb5c876590e053a9deab0645d85cd940230bf5260459b1"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trong trường hợp người đại diện theo ủy quyền vi phạm trách nhiệm, người đại diện theo ủy quyền sẽ phải chịu trách nhiệm trước chủ sở hữu, thành viên, cổ đông cử đại diện. Đồng thời, chủ sở hữu, thành viên, cổ đông cử đại diện sẽ chịu trách nhiệm trước bên thứ ba đối với trách nhiệm phát sinh liên quan đến quyền và nghĩa vụ được thực hiện thông qua người đại diện theo ủy quyền [evidence_id: sha256:2f4102acb830398176fb5c876590e053a9deab0645d85cd940230bf5260459b1].\n\nNgoài ra, mọi hạn chế của chủ sở hữu, thành viên, cổ đông đối với người đại diện theo ủy quyền trong việc thực hiện quyền, nghĩa vụ của họ tại Hội đồng thành viên, Đại hội đồng cổ đông đều không có hiệu lực đối với bên thứ ba [evidence_id: sha256:9892de1f6e77bad34d3a7d98fe96fcde4d3b715be022a01974866ddae4dd2a2c].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:2f4102acb830398176fb5c876590e053a9deab0645d85cd940230bf5260459b1",
+      "sha256:9892de1f6e77bad34d3a7d98fe96fcde4d3b715be022a01974866ddae4dd2a2c"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 11903
+  },
+  {
+    "row_id": 228,
+    "question": "Theo quy định tại Điều 24, trong trường hợp nào Điều lệ công ty bị thu hồi hiệu lực pháp luật?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:19d51c98a4a46e649b58c37e534e1f47175d93ff029c5801fd2de682781c40e1"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 10242
+  },
+  {
+    "row_id": 231,
+    "question": "Mức phí cụ thể để được cấp tài khoản đăng ký kinh doanh trên Hệ thống thông tin quốc gia là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:b39468c9d9c969371dfb859bb1f5c77bf817bd29fba3c1c5112a763f597a47cd"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6154
+  },
+  {
+    "row_id": 245,
+    "question": "Trong trường hợp tên riêng doanh nghiệp chỉ khác biệt bởi từ 'tân' hoặc các cụm từ như 'miền Bắc', 'miền Nam' so với doanh nghiệp đã đăng ký, quy định về tên gây nhầm lẫn có áp dụng cho công ty con không?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:cba19844cf7cb5a413e2d8d03be07af680b3495001814e70bd2936bc61d146e5",
+      "sha256:ba687b854adf35699c73a5a5c534a54d27797f2d8c21aca313aa3e8ec71781d6"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10841
+  },
+  {
+    "row_id": 283,
+    "question": "Mức phạt tiền cụ thể là bao nhiêu đối với Giám đốc không thông báo kịp thời cho chủ sở hữu công ty về doanh nghiệp mà mình làm chủ?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:397f336249287429a326cc8ef200649132e5e77cdf07628a8c22e7ea820f8f62"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6833
+  },
+  {
+    "row_id": 314,
+    "question": "Cổ đông phổ thông có quyền gì đối với việc mua cổ phần mới của công ty?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:e5f0aa1421fde3743e93c34ad7415c19c097d39467073d1eea33f2553f078760"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Cổ đông phổ thông có quyền ưu tiên mua cổ phần mới tương ứng với tỷ lệ sở hữu cổ phần phổ thông của từng cổ đông trong công ty. Điều này được quy định tại khoản 1 Điều 352 của Luật Bảo vệ môi trường 2020 [evidence_id: sha256:e5f0aa1421fde3743e93c34ad7415c19c097d39467073d1eea33f2553f078760].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:e5f0aa1421fde3743e93c34ad7415c19c097d39467073d1eea33f2553f078760"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6037
+  },
+  {
+    "row_id": 318,
+    "question": "Theo quy định, những đối tượng nào được phép nắm giữ cổ phần ưu đãi biểu quyết?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:d31a63a20b6443632c0de84a31db8a5e33e2e411a039fa5e8a9421f84b0d008a"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Theo quy định, chỉ có tổ chức được Chính phủ ủy quyền và cổ đông sáng lập được quyền nắm giữ cổ phần ưu đãi biểu quyết [evidence_id: sha256:d31a63a20b6443632c0de84a31db8a5e33e2e411a039fa5e8a9421f84b0d008a]. \n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:d31a63a20b6443632c0de84a31db8a5e33e2e411a039fa5e8a9421f84b0d008a"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 11080
+  },
+  {
+    "row_id": 323,
+    "question": "Sổ đăng ký cổ đông của công ty cổ phần phải được cơ quan công chứng nào xác nhận trước khi lưu giữ tại trụ sở chính?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:6e8ddf20a2a2385eb327dbae29139346f7d363f5124f7acb538807632609f9e5"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 11999
+  },
+  {
+    "row_id": 326,
+    "question": "Theo quy định, một cá nhân nhận cổ phần thông qua việc tặng cho thì cần điều kiện gì để chính thức trở thành cổ đông của công ty?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:2d04b090d28738095524f6e40af882a7ebf0a7a43ae5de32949479b6936ea1ce"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 12953
+  },
+  {
+    "row_id": 331,
+    "question": "Trong trường hợp cổ đông yêu cầu công ty mua lại cổ phần do không thông qua nghị quyết tổ chức lại công ty, thời hạn để cổ đông gửi yêu cầu và thời hạn để công ty thực hiện mua lại là bao lâu?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:89b88a118754d66d7e15fb4a4dff23c967cfdaa54fa25d0ce1c0c7be15d1cd4c",
+      "sha256:b03ec4e89cd14d19c316a18d487f3c171b2b0a325eabf6618962345cf3e1ea5c"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10227
+  },
+  {
+    "row_id": 333,
+    "question": "Trường hợp công ty không thông báo cho chủ nợ khi tổng giá trị tài sản giảm hơn 10% sau khi mua lại cổ phần thì sẽ bị xử phạt hành chính như thế nào?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:d446ee4e9bc56f7bcf0255001f5482a1d5a80fb58140bcfa82eeab678be2aa96"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trong bằng chứng pháp lý được cung cấp, không có thông tin cụ thể nào về mức phạt hành chính đối với trường hợp công ty không thông báo cho chủ nợ khi tổng giá trị tài sản giảm hơn 10% sau khi mua lại cổ phần. Do đó, tôi không thể cung cấp thông tin về mức phạt trong trường hợp này.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:d446ee4e9bc56f7bcf0255001f5482a1d5a80fb58140bcfa82eeab678be2aa96"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 10388
+  },
+  {
+    "row_id": 334,
+    "question": "Cổ tức phải được thanh toán đầy đủ trong thời hạn bao lâu kể từ ngày kết thúc họp Đại hội đồng cổ đông thường niên?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:5558541b2c1b2b800f1841f14f6086407a94f9e60a919cf8cd3ff5af8f8cbeb1"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Cổ tức phải được thanh toán đầy đủ trong thời hạn 06 tháng kể từ ngày kết thúc họp Đại hội đồng cổ đông thường niên [evidence_id: sha256:5558541b2c1b2b800f1841f14f6086407a94f9e60a919cf8cd3ff5af8f8cbeb1]. \n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:5558541b2c1b2b800f1841f14f6086407a94f9e60a919cf8cd3ff5af8f8cbeb1"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 8697
+  },
+  {
+    "row_id": 349,
+    "question": "Mức phạt tiền cụ thể đối với Chủ tịch Hội đồng quản trị nếu không ký tên vào phiếu lấy ý kiến cổ đông là bao nhiêu?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:ad11d84b423ca5ffefe2d2b5df23e3c3bea628e4d0711f9da39eedcc557e9424"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, nhưng trong bằng chứng pháp lý được cung cấp không có thông tin nào liên quan đến mức phạt tiền cụ thể đối với Chủ tịch Hội đồng quản trị nếu không ký tên vào phiếu lấy ý kiến cổ đông. Do đó, tôi không thể cung cấp câu trả lời cho câu hỏi này.\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:a5fbd6732bf59c926e9f29b8a8836bcb6c62ad37055cbc1212828ccfba4ee64c"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 8976
+  },
+  {
+    "row_id": 362,
+    "question": "Trong trường hợp Chủ tịch Hội đồng quản trị bị Tòa án cấm đảm nhiệm chức vụ và không có người được ủy quyền, việc chọn người thay thế được thực hiện theo quy trình nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:6ab4d07c75db4d0efb086979efc18b4a2be634d21294ef78b95b7c8470b89279"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Trong trường hợp Chủ tịch Hội đồng quản trị bị Tòa án cấm đảm nhiệm chức vụ và không có người được ủy quyền, việc chọn người thay thế sẽ được thực hiện theo quy trình như sau: Các thành viên còn lại của Hội đồng quản trị sẽ bầu một người trong số các thành viên giữ chức Chủ tịch Hội đồng quản trị theo nguyên tắc đa số thành viên còn lại tán thành cho đến khi có quyết định mới của Hội đồng quản trị [evidence_id: sha256:6ab4d07c75db4d0efb086979efc18b4a2be634d21294ef78b95b7c8470b89279].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:6ab4d07c75db4d0efb086979efc18b4a2be634d21294ef78b95b7c8470b89279"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 10269
+  },
+  {
+    "row_id": 375,
+    "question": "Khi cổ đông thực hiện khởi kiện nhân danh công ty đối với hành vi lạm dụng chức vụ để tư lợi của người quản lý, chi phí khởi kiện được quy định chi trả như thế nào?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:34d60de8a3f78cc52fbd24c546a77e2f15b2fc95e213f200eb1389bdaa6d2912"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Khi cổ đông thực hiện khởi kiện nhân danh công ty đối với hành vi lạm dụng chức vụ để tư lợi của người quản lý, chi phí khởi kiện sẽ được tính vào chi phí của công ty, trừ trường hợp bị bác yêu cầu khởi kiện. Điều này được quy định trong Điều 422 của Luật Bảo vệ môi trường 2020, cụ thể là: \"Chi phí khởi kiện trong trường hợp cổ đông, nhóm cổ đông khởi kiện nhân danh công ty được tính vào chi phí của công ty, trừ trường hợp bị bác yêu cầu khởi kiện\" [evidence_id: sha256:34d60de8a3f78cc52fbd24c546a77e2f15b2fc95e213f200eb1389bdaa6d2912].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:34d60de8a3f78cc52fbd24c546a77e2f15b2fc95e213f200eb1389bdaa6d2912"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12843
+  },
+  {
+    "row_id": 380,
+    "question": "Đại hội đồng cổ đông bãi nhiệm Kiểm soát viên trong những trường hợp nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:e7774395e09ef1ccf6e6b6a7bbef905b45978ca67110f6f898a089d278d15e06"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Đại hội đồng cổ đông bãi nhiệm Kiểm soát viên trong các trường hợp sau:\n\n1. Không hoàn thành nhiệm vụ, công việc được phân công.\n2. Không thực hiện quyền và nghĩa vụ của mình trong 06 tháng liên tục, trừ trường hợp bất khả kháng.\n3. Vi phạm nhiều lần, vi phạm nghiêm trọng nghĩa vụ của Kiểm soát viên theo quy định của Luật này và Điều lệ công ty.\n4. Trường hợp khác theo nghị quyết Đại hội đồng cổ đông.\n\nTrích dẫn: [evidence_id: sha256:e7774395e09ef1ccf6e6b6a7bbef905b45978ca67110f6f898a089d278d15e06].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:e7774395e09ef1ccf6e6b6a7bbef905b45978ca67110f6f898a089d278d15e06"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 10887
+  },
+  {
+    "row_id": 383,
+    "question": "Theo quy định tại văn bản, mức phạt tiền cụ thể là bao nhiêu đối với thành viên hợp danh không góp đủ vốn đúng hạn?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:ca02c11a0128861e12650c168bd32eda6ea7e850644d1d888a6cc95b04d149d0"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 6157
+  },
+  {
+    "row_id": 391,
+    "question": "Theo quy định tại Điều 185, những hành vi cụ thể nào được coi là vi phạm Điều 180 dẫn đến việc thành viên hợp danh bị khai trừ?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:e75c76bdac4830c1403edac575117544c7de8f2d41837b7adeaf399b2f9436ae"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Theo quy định tại Điều 180 của Luật Bảo vệ môi trường 2020, những hành vi cụ thể được coi là vi phạm dẫn đến việc thành viên hợp danh bị khai trừ bao gồm:\n\n1. Không có khả năng góp vốn hoặc không góp vốn như đã cam kết sau khi công ty đã có yêu cầu lần thứ hai.\n2. Vi phạm quy định tại Điều 180 của Luật này.\n3. Tiến hành công việc kinh doanh không trung thực, không cẩn trọng hoặc có hành vi không thích hợp khác gây thiệt hại nghiêm trọng đến lợi ích của công ty và thành viên khác.\n4. Không thực hiện đúng nghĩa vụ của thành viên hợp danh [evidence_id: sha256:e75c76bdac4830c1403edac575117544c7de8f2d41837b7adeaf399b2f9436ae].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:e75c76bdac4830c1403edac575117544c7de8f2d41837b7adeaf399b2f9436ae"
+    ],
+    "abstained": false,
+    "abstained_correctly": false,
+    "citation_metrics": {
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "citation_f1": 0.0
+    },
+    "latency_ms": 14201
+  },
+  {
+    "row_id": 396,
+    "question": "Vào cuối năm tài chính, công ty mẹ phải lập những loại báo cáo tổng hợp nào và trong trường hợp công ty mẹ gây thiệt hại cho công ty con mà không đền bù, cổ đông cần sở hữu tối thiểu bao nhiêu vốn điều lệ để có quyền yêu cầu bồi thường?",
+    "question_type": "multi-hop",
+    "gold_evidence_ids": [
+      "sha256:bd72473858a6ea124e94c89843e1090dd8137aea992b14dde996a15a11c77616",
+      "sha256:8891d2f0b9d6fcf8579e7c9a7a2676b13c83c6f05036be37a03f1b5e35130c42"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Vào cuối năm tài chính, công ty mẹ phải lập các loại báo cáo tổng hợp sau đây:\n\n1. Báo cáo tài chính hợp nhất của công ty mẹ theo quy định của pháp luật về kế toán.\n2. Báo cáo tổng hợp kết quả kinh doanh hằng năm của công ty mẹ và công ty con.\n3. Báo cáo tổng hợp công tác quản lý, điều hành của công ty mẹ và công ty con [evidence_id: sha256:1b9563dfc6565db1960ef4734880b9ec3f601da59a0e8e07ea390fe1bd3a04e5].\n\nTrong trường hợp công ty mẹ gây thiệt hại cho công ty con mà không đền bù, cổ đông cần sở hữu tối thiểu 01% vốn điều lệ của công ty để có quyền yêu cầu bồi thường [evidence_id: sha256:bd72473858a6ea124e94c89843e1090dd8137aea992b14dde996a15a11c77616].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:bd72473858a6ea124e94c89843e1090dd8137aea992b14dde996a15a11c77616",
+      "sha256:1b9563dfc6565db1960ef4734880b9ec3f601da59a0e8e07ea390fe1bd3a04e5"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 0.5,
+      "citation_recall": 0.5,
+      "citation_f1": 0.5
+    },
+    "latency_ms": 9603
+  },
+  {
+    "row_id": 408,
+    "question": "Hồ sơ đăng ký chuyển đổi doanh nghiệp tư nhân thành công ty trách nhiệm hữu hạn bao gồm những loại giấy tờ cụ thể nào để Cơ quan đăng ký kinh doanh xem xét?",
+    "question_type": "unanswerable",
+    "gold_evidence_ids": [
+      "sha256:57689846b7c3fa8c7092d19bcf129a7a3738cebe3328b03a8166c02db4eed669"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Xin lỗi, **tài liệu hiện có trong cơ sở dữ liệu không chứa đủ căn cứ pháp lý** để trả lời chính xác câu hỏi của bạn.\n\n**Gợi ý để có kết quả tốt hơn:**\n- Hãy thử diễn đạt câu hỏi cụ thể hơn hoặc nêu rõ số Điều, Chương bạn quan tâm.\n- Cung cấp thêm bối cảnh về chủ thể áp dụng (cá nhân, doanh nghiệp, cơ quan quản lý).\n\n*Lưu ý: Hệ thống được thiết kế để từ chối trả lời an toàn nhằm tránh đưa ra thông tin pháp lý không có căn cứ.*",
+    "cited_ids": [],
+    "abstained": true,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 9055
+  },
+  {
+    "row_id": 412,
+    "question": "Thứ tự ưu tiên thanh toán các khoản nợ của doanh nghiệp khi giải thể được quy định như thế nào?",
+    "question_type": "factoid",
+    "gold_evidence_ids": [
+      "sha256:5efc7c04e47c0ebbd108e451ab1d837f545b13c0239aa51ad2649aaaa44a1983"
+    ],
+    "gold_answer": "",
+    "generated_answer": "Thứ tự ưu tiên thanh toán các khoản nợ của doanh nghiệp khi giải thể được quy định như sau: \n\n1. Các khoản nợ lương, trợ cấp thôi việc, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp theo quy định của pháp luật và các quyền lợi khác của người lao động theo thỏa ước lao động tập thể và hợp đồng lao động đã ký kết;\n2. Nợ thuế;\n3. Các khoản nợ khác.\n\nThông tin này được nêu rõ trong Điều 466, Khoản 5 của Luật Bảo vệ môi trường 2020 [evidence_id: sha256:5efc7c04e47c0ebbd108e451ab1d837f545b13c0239aa51ad2649aaaa44a1983].\n\n*Lưu ý: Đây là hệ thống nghiên cứu thử nghiệm (Research Prototype), không thay thế tư vấn pháp lý chuyên nghiệp.*",
+    "cited_ids": [
+      "sha256:5efc7c04e47c0ebbd108e451ab1d837f545b13c0239aa51ad2649aaaa44a1983"
+    ],
+    "abstained": false,
+    "abstained_correctly": true,
+    "citation_metrics": {
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "citation_f1": 1.0
+    },
+    "latency_ms": 12414
+  }
+]

@@ -1,0 +1,993 @@
+{
+  "metadata": {
+    "name": "VietLegal-GraphRAG-60-Golden-Benchmark",
+    "version": "1.0.0",
+    "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+    "created_at": "2026-08-26T13:26:27.616771+00:00",
+    "random_seed": 42,
+    "total_test_cases": 60,
+    "distribution": {
+      "factoid": 20,
+      "multi-hop": 20,
+      "unanswerable": 20
+    },
+    "integrity_sha256": "8a838f9fbddc769e06e5592a3f1d45c1836978b46aab383e69ed4670f0ab862f"
+  },
+  "test_row_ids": [
+    2,
+    4,
+    8,
+    9,
+    10,
+    12,
+    14,
+    17,
+    23,
+    27,
+    30,
+    31,
+    32,
+    34,
+    36,
+    38,
+    41,
+    44,
+    46,
+    49,
+    52,
+    61,
+    64,
+    81,
+    84,
+    86,
+    89,
+    92,
+    94,
+    98,
+    102,
+    107,
+    108,
+    109,
+    111,
+    115,
+    117,
+    119,
+    122,
+    126,
+    130,
+    141,
+    148,
+    156,
+    163,
+    164,
+    165,
+    166,
+    169,
+    175,
+    183,
+    187,
+    188,
+    189,
+    191,
+    198,
+    200,
+    201,
+    202,
+    204
+  ],
+  "test_cases": [
+    {
+      "row_id": 2,
+      "question": "Sự khác biệt cơ bản về tính chất áp dụng giữa quy chuẩn kỹ thuật môi trường và tiêu chuẩn môi trường là gì?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Quy chuẩn kỹ thuật môi trường là quy định bắt buộc áp dụng, trong khi tiêu chuẩn môi trường là quy định tự nguyện áp dụng.",
+      "evidence_ids": [
+        "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306",
+        "sha256:0ebba54e7cc4026d46cdaf5c3ff6810590a1ba4061bf5bf990220ed578d2a353"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 4,
+      "question": "Hạn ngạch phát thải khí nhà kính được tính theo đơn vị cụ thể nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Tính theo tấn khí carbon dioxide (CO2) hoặc tấn khí carbon dioxide (CO2) tương đương.",
+      "evidence_ids": [
+        "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 8,
+      "question": "Nội dung bảo vệ môi trường nước mặt bao gồm những hoạt động chính nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Nội dung bảo vệ môi trường nước mặt bao gồm: thống kê, đánh giá, giảm thiểu và xử lý nước thải; quan trắc, đánh giá chất lượng nước, trầm tích, môi trường thủy sinh và công khai thông tin; điều tra, đánh giá khả năng chịu tải và công bố các khu vực không còn khả năng chịu tải; xử lý ô nhiễm, cải tạo, phục hồi môi trường; quan trắc, đánh giá chất lượng môi trường sông liên quốc gia và chia sẻ thông tin.",
+      "evidence_ids": [
+        "sha256:5ba0f5279903ce8788eb217779c16be4df277b6ec3be79472e3aca6eac3da198"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 9,
+      "question": "Trong trường hợp môi trường nước mặt được công bố là không còn khả năng chịu tải, một dự án đầu tư mới xả nước thải trực tiếp vẫn có thể được cấp giấy phép môi trường nếu đáp ứng điều kiện gì?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Dự án vẫn có thể được cấp phép nếu thuộc một trong các trường hợp: có phương án xử lý nước thải đạt quy chuẩn kỹ thuật môi trường về chất lượng nước mặt trước khi thải; có phương án tuần hoàn, tái sử dụng không làm phát sinh thêm nước thải; hoặc là dự án đầu tư xử lý ô nhiễm, cải tạo, phục hồi, cải thiện chất lượng môi trường khu vực bị ô nhiễm.",
+      "evidence_ids": [
+        "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 10,
+      "question": "Cơ quan nào có trách nhiệm xây dựng kế hoạch quản lý chất lượng môi trường nước mặt đối với sông, hồ liên tỉnh và kế hoạch này phải phù hợp với quy hoạch nào?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Bộ Tài nguyên và Môi trường có trách nhiệm xây dựng kế hoạch quản lý chất lượng môi trường nước mặt đối với sông, hồ liên tỉnh và kế hoạch này phải phù hợp với Quy hoạch bảo vệ môi trường quốc gia.",
+      "evidence_ids": [
+        "sha256:eb144cdd7eac20fd7593f467e6ff1aa06f09f1eb32bef9afbf74718596778c67",
+        "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 12,
+      "question": "Kế hoạch quản lý chất lượng môi trường nước mặt được lập theo thời kỳ bao nhiêu năm?",
+      "question_type": "factoid",
+      "ground_truth_answer": "05 năm.",
+      "evidence_ids": [
+        "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 14,
+      "question": "Thời hạn của Kế hoạch quốc gia về quản lý chất lượng môi trường không khí được quy định là bao nhiêu năm?",
+      "question_type": "factoid",
+      "ground_truth_answer": "05 năm.",
+      "evidence_ids": [
+        "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 17,
+      "question": "Mức kinh phí cụ thể mà Nhà nước chi trả để phục hồi môi trường đất bị ô nhiễm do lịch sử để lại là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:10cd4c2f85576fbaebc5ee3c0db0f1cb5c76c345bcb6b13da06a4586ef51c594"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 23,
+      "question": "Mức phí cụ thể mà cơ quan xây dựng quy hoạch phải nộp cho Bộ Tài nguyên và Môi trường để lấy ý kiến bằng văn bản về nội dung đánh giá môi trường chiến lược là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:a953321c6d8d302ab721982b8eff589790f28cbf321589e228f9f32f92ace884"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 27,
+      "question": "Cơ quan nào có thẩm quyền phê duyệt báo cáo đánh giá sơ bộ tác động môi trường cho dự án nhóm I?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:77785831084218c2f1b6578f1935cfd77ff5c07dd64a39740de9cc8983a3acf9"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 30,
+      "question": "Hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bao gồm những tài liệu gì?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Hồ sơ bao gồm: văn bản đề nghị thẩm định báo cáo đánh giá tác động môi trường, báo cáo đánh giá tác động môi trường, và báo cáo nghiên cứu khả thi hoặc tài liệu tương đương.",
+      "evidence_ids": [
+        "sha256:2daf65e0763ef821ea36436c89a3bb2ca42e59659275247273d2386e0ea5be91"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 31,
+      "question": "Trong trường hợp dự án đầu tư thuộc danh mục bí mật nhà nước, chủ đầu tư cần thực hiện tham vấn ý kiến chuyên gia trong bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:1dac2070a4648e4f11922065262e10107900cd57b8c7efe6dc33e1b403b8f886"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 32,
+      "question": "Chuyên gia có bằng thạc sĩ cần có bao nhiêu năm kinh nghiệm công tác để trở thành thành viên hội đồng thẩm định báo cáo đánh giá tác động môi trường?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Ít nhất là 03 năm.",
+      "evidence_ids": [
+        "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 34,
+      "question": "Thời hạn thẩm định báo cáo đánh giá tác động môi trường đối với dự án đầu tư nhóm I được quy định là bao nhiêu ngày?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Không quá 45 ngày.",
+      "evidence_ids": [
+        "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 36,
+      "question": "Đối với dự án đầu tư nằm trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên, cơ quan nào có thẩm quyền thẩm định báo cáo đánh giá tác động môi trường và thời hạn ra quyết định phê duyệt là bao lâu kể từ khi nhận được báo cáo đã chỉnh sửa?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Cơ quan có thẩm quyền thẩm định là Bộ Tài nguyên và Môi trường; thời hạn ra quyết định phê duyệt là 20 ngày kể từ ngày nhận được báo cáo đánh giá tác động môi trường đã được chỉnh sửa, bổ sung theo yêu cầu.",
+      "evidence_ids": [
+        "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+        "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 38,
+      "question": "Đối với dự án không thuộc bí mật nhà nước do Bộ Tài nguyên và Môi trường thẩm định, các cơ quan hành chính địa phương nào sẽ nhận được quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Ủy ban nhân dân cấp tỉnh; cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh; Ủy ban nhân dân cấp huyện; Ủy ban nhân dân cấp xã nơi thực hiện dự án đầu tư; và Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế (đối với dự án trong khu sản xuất, kinh doanh, dịch vụ tập trung).",
+      "evidence_ids": [
+        "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 41,
+      "question": "Hồ sơ đề nghị cấp giấy phép môi trường bao gồm những loại giấy tờ và tài liệu pháp lý cụ thể nào?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:407f6e3350c56b9a526355c6e6c404a19178a7a6e3e3d63cabe186c2d54ad1eb"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 44,
+      "question": "Trong trường hợp Quy hoạch bảo vệ môi trường quốc gia chưa được cơ quan nhà nước có thẩm quyền ban hành, việc cấp giấy phép môi trường dựa trên những căn cứ nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Căn cứ vào hồ sơ đề nghị cấp giấy phép môi trường; báo cáo đánh giá tác động môi trường đã được phê duyệt kết quả thẩm định (nếu có); quy chuẩn kỹ thuật môi trường; các quy định của pháp luật về bảo vệ môi trường, tài nguyên nước và quy định khác có liên quan.",
+      "evidence_ids": [
+        "sha256:4754c3906160c68adc0045cf6a3f33a4144477a706fbea58ea0b63d8a3632ba9"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 46,
+      "question": "Đối với dự án đầu tư thực hiện theo nhiều giai đoạn và có nhiều hạng mục phát sinh chất thải, việc cấp và tích hợp giấy phép môi trường được thực hiện như thế nào?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Giấy phép môi trường có thể cấp cho từng giai đoạn, công trình, hạng mục công trình có phát sinh chất thải; giấy phép cấp sau sẽ tích hợp nội dung giấy phép được cấp trước vẫn còn hiệu lực.",
+      "evidence_ids": [
+        "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 49,
+      "question": "Trong trường hợp một dự án có hoạt động xả nước thải vào công trình thủy lợi, quy trình lấy ý kiến và thành phần hội đồng thẩm định được quy định phối hợp như thế nào?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Cơ quan cấp phép phải lấy ý kiến bằng văn bản và đạt được sự đồng thuận của cơ quan quản lý công trình thủy lợi trước khi cấp phép; đồng thời, trong thành phần hội đồng thẩm định hoặc đoàn kiểm tra phải có đại diện của cơ quan nhà nước quản lý công trình thủy lợi đó.",
+      "evidence_ids": [
+        "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+        "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 52,
+      "question": "Trong trường hợp dự án đầu tư có nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất, chủ dự án phải gửi báo cáo kết quả vận hành thử nghiệm vào thời điểm nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Trước khi kết thúc vận hành thử nghiệm 45 ngày.",
+      "evidence_ids": [
+        "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 61,
+      "question": "Mức xử phạt hành chính cụ thể đối với chủ đầu tư hạ tầng cụm công nghiệp khi không bố trí ít nhất một nhân sự phụ trách bảo vệ môi trường là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 64,
+      "question": "Tổ chức, cá nhân sản xuất, nhập khẩu sản phẩm có giá trị tái chế có những lựa chọn nào để thực hiện trách nhiệm tái chế và nghĩa vụ báo cáo tương ứng là gì?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Có hai hình thức lựa chọn: tự tổ chức tái chế hoặc đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam. Về báo cáo, phải đăng ký kế hoạch và báo cáo kết quả tái chế hằng năm đến Bộ Tài nguyên và Môi trường, trừ trường hợp đã đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam.",
+      "evidence_ids": [
+        "sha256:68647dadb38810d7bec385cc9416f5cf81a8a328884a3d81da81c2a8e426fb98"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 81,
+      "question": "Mức xử phạt hành chính cụ thể là bao nhiêu đối với hành vi hộ gia đình tại nông thôn đổ chất thải xây dựng xuống sông ngòi làm ảnh hưởng cảnh quan?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:93f7648289be5f76c812949f4b8083c92698a3012a1783f86702a3037349990f"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 84,
+      "question": "Trong nội dung của phương án cải tạo, phục hồi môi trường, những thông tin nào liên quan đến kế hoạch thời gian và dự toán tài chính cần được quy định?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Kế hoạch thực hiện phân chia theo từng năm, từng giai đoạn; chương trình quan trắc môi trường; kế hoạch kiểm tra, xác nhận hoàn thành phương án; bảng dự toán kinh phí cho từng hạng mục và các khoản tiền ký quỹ theo lộ trình.",
+      "evidence_ids": [
+        "sha256:660806659286e31d458bc649065fac240bda723270501c695767bd0d3c634c03"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 86,
+      "question": "Cơ quan nào có trách nhiệm chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ để hướng dẫn và tổ chức thực hiện các yêu cầu về bảo vệ môi trường trong quản lý chất ô nhiễm khó phân hủy?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Bộ Tài nguyên và Môi trường.",
+      "evidence_ids": [
+        "sha256:5275ec9c7e8b1640ce3b3c70307c08627a2233ddf0080f24b4946e45bd8b4f98"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 89,
+      "question": "Thời hạn cụ thể để cơ quan có thẩm quyền tiến hành kiểm tra việc ký quỹ bảo vệ môi trường của doanh nghiệp nhập khẩu phế liệu là bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:817664ef18fbe11c9135d27448dbeee8919507f223b2309ab048cb8e042f9960"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 92,
+      "question": "Cơ quan nào có thẩm quyền ban hành danh mục chất thải nguy hại và quy định yêu cầu kỹ thuật đối với phương tiện vận chuyển chất thải rắn sinh hoạt?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Bộ trưởng Bộ Tài nguyên và Môi trường.",
+      "evidence_ids": [
+        "sha256:b6479d784c22ebd8eb301cfb98ddc3ed24372aad50d05034780c4f528608c1ca"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 94,
+      "question": "Nội dung chính của kiểm toán môi trường đối với cơ sở sản xuất, kinh doanh, dịch vụ bao gồm những gì?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Nội dung chính bao gồm việc sử dụng năng lượng, hóa chất, nguyên liệu, phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất; kiểm soát ô nhiễm và quản lý chất thải.",
+      "evidence_ids": [
+        "sha256:21aa2e4300637e789a894c2baa7ea66d9a157df739b22bcdff776038220301f1"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 98,
+      "question": "Việc lựa chọn cơ sở xử lý chất thải rắn sinh hoạt của Ủy ban nhân dân các cấp được thực hiện như thế nào và loại hình đầu tư nào không được khuyến khích?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Ủy ban nhân dân các cấp lựa chọn cơ sở xử lý thông qua hình thức đấu thầu (hoặc đặt hàng, giao nhiệm vụ nếu không thể đấu thầu); không khuyến khích đầu tư cơ sở chỉ có phạm vi phục vụ trên địa bàn một đơn vị hành chính cấp xã.",
+      "evidence_ids": [
+        "sha256:7a51d316d6a87d96b42b842e8924c4c37a9ac04562ad717505d116c29d5fb3f1"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 102,
+      "question": "Phương tiện vận chuyển chất thải rắn công nghiệp thông thường phải xử lý cần đáp ứng những yêu cầu gì về thiết bị và vận hành?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Phương tiện vận chuyển phải có thiết bị định vị đáp ứng yêu cầu kỹ thuật, hoạt động theo tuyến đường và thời gian quy định của Ủy ban nhân dân cấp tỉnh.",
+      "evidence_ids": [
+        "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 107,
+      "question": "Mức tiền ký quỹ bảo vệ môi trường cụ thể cho hoạt động chôn lấp chất thải nguy hại được quy định là bao nhiêu triệu đồng?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập.",
+      "evidence_ids": [
+        "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 108,
+      "question": "Hệ thống thu gom, xử lý nước thải tại các khu dân cư tập trung mới phải được thiết kế như thế nào so với hệ thống thoát nước mưa?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Phải có hệ thống thu gom, xử lý nước thải riêng biệt với hệ thống thoát nước mưa, trừ trường hợp đặc thù do Chính phủ quy định.",
+      "evidence_ids": [
+        "sha256:c143a1f439a4443908009e367ecc90f7f408a37d37132ef0a4b08173a533e83b"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 109,
+      "question": "Ủy ban nhân dân cấp tỉnh có những trách nhiệm cụ thể nào trong việc quản lý nước thải theo nội dung Điều 86?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:bfee00d4d2ff53bf60ab808b642321a5823ff7be68e87f5721f74af005dca91e"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 111,
+      "question": "Quy định về mức xử phạt hành chính đối với phương tiện giao thông không có bộ phận lọc khí thải là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:3f05a6c9ffbe7b3ffa92940bd8dc9f694e97246dab669526cc2b36dd047ae91e"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 115,
+      "question": "Trách nhiệm xây dựng và tần suất cập nhật danh mục các cơ sở phải thực hiện kiểm kê khí nhà kính được quy định như thế nào?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Bộ Tài nguyên và Môi trường có trách nhiệm xây dựng và trình Thủ tướng Chính phủ phê duyệt danh mục; danh mục này sẽ được cập nhật 02 năm một lần.",
+      "evidence_ids": [
+        "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+        "sha256:2000ec36cda319f3a68d8b56896da73a0504574e4f39682bdd94bf47213d8a52"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 117,
+      "question": "Mức phạt hành chính cụ thể đối với Ủy ban nhân dân cấp tỉnh nếu không cung cấp thông tin phục vụ kiểm kê khí nhà kính cấp quốc gia là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 119,
+      "question": "Các nội dung chính của hoạt động bảo vệ tầng ô-dôn là gì và cơ quan nào chịu trách nhiệm chủ trì trình Thủ tướng Chính phủ ban hành Kế hoạch quốc gia quản lý các chất làm suy giảm tầng ô-dôn?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Nội dung bảo vệ tầng ô-dôn gồm quản lý sản xuất, xuất khẩu, nhập khẩu, tiêu thụ; thu gom, tái chế, tiêu hủy các chất làm suy giảm tầng ô-dôn; phát triển công nghệ thân thiện khí hậu. Bộ Tài nguyên và Môi trường chịu trách nhiệm chủ trì trình Thủ tướng Chính phủ ban hành Kế hoạch quốc gia.",
+      "evidence_ids": [
+        "sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19",
+        "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 122,
+      "question": "Trách nhiệm và tần suất thực hiện báo cáo về ứng phó với biến đổi khí hậu của Bộ Tài nguyên và Môi trường so với các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh khác nhau như thế nào?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh có trách nhiệm lập báo cáo hằng năm thuộc phạm vi quản lý gửi Bộ Tài nguyên và Môi trường. Trong khi đó, Bộ Tài nguyên và Môi trường định kỳ 05 năm một lần xây dựng báo cáo quốc gia trình Chính phủ để báo cáo Quốc hội, đồng thời hướng dẫn các cơ quan trên lập báo cáo.",
+      "evidence_ids": [
+        "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 126,
+      "question": "Định kỳ bao lâu thì các quy chuẩn kỹ thuật môi trường về chất thải và quản lý chất thải phải được rà soát, cập nhật và điều chỉnh?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Định kỳ 05 năm một lần hoặc khi cần thiết.",
+      "evidence_ids": [
+        "sha256:7bc4f6c02efdcd8853a69f063a26ebe6e55ab31865087d91eca23aa61fd550fa"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 130,
+      "question": "Bộ Khoa học và Công nghệ có trách nhiệm gì đối với các quy chuẩn kỹ thuật môi trường và tiêu chuẩn quốc gia về môi trường?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Bộ Khoa học và Công nghệ tổ chức thẩm định các quy chuẩn kỹ thuật môi trường; tổ chức thẩm định và công bố tiêu chuẩn quốc gia về môi trường.",
+      "evidence_ids": [
+        "sha256:0e3860c7d97a986bd8378c24da21e94aad69b998acf6373865b94d53f0a3815a",
+        "sha256:8d863d567c6d9c3f959f3450c8d8132c786cfa6a34f78dfe8711b14343bdfb84"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 141,
+      "question": "Mức xử phạt hành chính cụ thể là bao nhiêu tiền đối với các dự án đầu tư không thực hiện quan trắc bụi và khí thải công nghiệp định kỳ?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+        "sha256:ee55f220926ede03c3fe42cc3193fed3fbdcb699ffac5137159717176b79fde7"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 148,
+      "question": "Báo cáo công tác bảo vệ môi trường có thể được gửi tới cơ quan có thẩm quyền dưới những hình thức nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Bản giấy hoặc bản điện tử.",
+      "evidence_ids": [
+        "sha256:4f70eab9b06835abfb5c288f7d687cf4736f7b11dea198e6a01eb6722a87d5ad"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 156,
+      "question": "Khi xảy ra sự cố môi trường, thông tin phải được thông báo đến những cơ quan nào và các cơ quan đó có trách nhiệm gì trong việc xác minh?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Thông tin phải được thông báo kịp thời đến Ban chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn cấp huyện và Ủy ban nhân dân cấp xã nơi xảy ra sự cố. Hai cơ quan này có trách nhiệm phối hợp trực tiếp xác minh, tổ chức ứng phó kịp thời và báo cáo Ủy ban nhân dân cấp huyện.",
+      "evidence_ids": [
+        "sha256:8226cf5afb4fef34a93ca1612adf8da2b7895439f1a68c6f99ce05de40f25236",
+        "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 163,
+      "question": "Theo quy định, cơ quan nào có trách nhiệm tham mưu cho Ủy ban nhân dân cấp tỉnh thực hiện phục hồi môi trường và đối tượng gây ra sự cố phải thực hiện nghĩa vụ tài chính gì?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh tham mưu cho Ủy ban nhân dân cùng cấp thực hiện phục hồi môi trường; tổ chức, cá nhân gây ra sự cố có trách nhiệm chi trả kịp thời, toàn bộ chi phí ứng phó và phục hồi môi trường (hoặc thanh toán lại cho Nhà nước nếu Nhà nước đã tổ chức thực hiện).",
+      "evidence_ids": [
+        "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+        "sha256:70a9a07e3ba36e51529287623f7960aa328f6582978cb75324ab7eb2f3c30c7c"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 164,
+      "question": "Khi có từ 02 tổ chức, cá nhân trở lên gây thiệt hại về môi trường, trách nhiệm bồi thường và chi trả chi phí được xác định dựa trên những yếu tố nào, và ai sẽ quyết định nếu không xác định được tỷ lệ trách nhiệm?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Trách nhiệm bồi thường được xác định dựa trên loại chất ô nhiễm, lượng phát thải, các yếu tố khác và tỷ lệ gây thiệt hại trong tổng thiệt hại; nếu không xác định được tỷ lệ thì cơ quan trọng tài hoặc Tòa án quyết định.",
+      "evidence_ids": [
+        "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 165,
+      "question": "Quy trình và hồ sơ cụ thể để cá nhân thực hiện thủ tục thanh toán bồi hoàn nhân công khi được huy động ứng phó sự cố môi trường gồm những giấy tờ gì?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:b0bd079c5d4f01d0e6beb95fdf425f1805d885c57fc97595be36583cebcfe6d0"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 166,
+      "question": "Trong trường hợp có nhiều bên gây thiệt hại về môi trường nhưng không thể xác định được tỷ lệ trách nhiệm giữa các bên, cơ quan nào có thẩm quyền quyết định việc bồi thường?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Cơ quan trọng tài hoặc Tòa án quyết định theo thẩm quyền.",
+      "evidence_ids": [
+        "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 169,
+      "question": "Thời hạn cụ thể để Bộ Tài nguyên và Môi trường hoàn thành việc thẩm định dữ liệu xác định thiệt hại môi trường đối với địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên là bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 175,
+      "question": "Thời điểm cụ thể bắt đầu triển khai vận hành thị trường các-bon trong nước được quy định là ngày nào?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 183,
+      "question": "Hạn mức huy động vốn tối đa từ việc phát hành trái phiếu xanh của một doanh nghiệp được quy định cụ thể là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:907dc20cf4073f4867f476c0eeefdddc11248774094ed8fe9b2bf886c8495c5a"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 187,
+      "question": "Văn bản quy định mức phạt tiền cụ thể là bao nhiêu đối với hành vi vi phạm các điều ước quốc tế về môi trường?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:9a1fc6d942fb468eeec728c84b689e4dd356375e1b8d85b3fa790479e8aeaa35"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 188,
+      "question": "Trách nhiệm của tổ chức chính trị - xã hội trong việc bảo vệ môi trường được quy định như thế nào?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Tổ chức chính trị - xã hội có trách nhiệm tuân thủ pháp luật về bảo vệ môi trường và tham gia các hoạt động bảo vệ môi trường.",
+      "evidence_ids": [
+        "sha256:bdc893d8278cdf7c85b88e820f5ff212dacdf6ef21f09fc3379b086a2b50fc16"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 189,
+      "question": "Đại diện cộng đồng dân cư có quyền yêu cầu thông tin từ những bên nào và chủ dự án có nghĩa vụ gì đối với các yêu cầu này?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Đại diện cộng đồng dân cư có quyền yêu cầu cung cấp thông tin từ chủ dự án đầu tư (thông qua đối thoại hoặc văn bản) và yêu cầu cơ quan nhà nước cung cấp kết quả thanh tra, kiểm tra, xử lý; chủ dự án có nghĩa vụ thực hiện các yêu cầu này phù hợp với quy định pháp luật.",
+      "evidence_ids": [
+        "sha256:c86d6181caf017bbac5ba68d0efab784e6fe3d9fcb4e52f27675c0c4544aac70",
+        "sha256:f064b31bc5d15d57dd66d7d66ef7a4a4408cce91ff16a0ab00a3b3eb4312f193",
+        "sha256:b9a45e2701a992c7ab4c7467063848311ef3cdcd66e20ef9f82f805f4614840f"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 191,
+      "question": "Quy định về mức tiền xử phạt cụ thể đối với hộ gia đình vi phạm quy định bảo vệ môi trường được nêu như thế nào?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:3303f0b7d22c5fb20d031385af62c64e73976fb1570de8b8df119a67986d2c28"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 198,
+      "question": "Bộ Quốc phòng có trách nhiệm gì trong việc ứng phó sự cố môi trường?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Bộ Quốc phòng có trách nhiệm xây dựng, tổ chức lực lượng, phương tiện tham gia ứng phó, khắc phục sự cố môi trường.",
+      "evidence_ids": [
+        "sha256:86332a34cc5cc1e020c5ac286d6fbe8798d8cb15ce36efde3f0c4a4775513177"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 200,
+      "question": "Cơ quan nào có trách nhiệm thực hiện các nhiệm vụ bảo vệ môi trường khác do Ủy ban nhân dân cấp huyện giao?",
+      "question_type": "multi-hop",
+      "ground_truth_answer": "Ủy ban nhân dân cấp xã.",
+      "evidence_ids": [
+        "sha256:747ef5f5d9df33289a62246e5ff2b87b9e082551835fd64093053c278685159b",
+        "sha256:a0e4f4797201adddc4eeb30aa5d67534f0921cece54481bfc52a20d5e804a721"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 201,
+      "question": "Mức tiền phạt cụ thể mà Ủy ban nhân dân cấp xã được phép áp dụng khi xử lý vi phạm pháp luật về bảo vệ môi trường là bao nhiêu?",
+      "question_type": "unanswerable",
+      "ground_truth_answer": "Tài liệu không đề cập",
+      "evidence_ids": [
+        "sha256:df7a87a5eaa66dc112f984ba7ab4ce1ff4cef2d55c4bf7cafe82c083bfac39f6"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 202,
+      "question": "Cơ quan nào có thẩm quyền quy định trách nhiệm bảo vệ môi trường của chính quyền địa phương tại đơn vị hành chính - kinh tế đặc biệt?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Do Quốc hội quy định khi thành lập đơn vị hành chính - kinh tế đặc biệt đó, trừ trường hợp pháp luật về đơn vị hành chính - kinh tế đặc biệt đã quy định.",
+      "evidence_ids": [
+        "sha256:a1855828d6e74275cbbe7b2a35759646e70d022bf327e1f433ac4591055f380b"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    },
+    {
+      "row_id": 204,
+      "question": "Cơ quan nào có thẩm quyền quy định phí thẩm định báo cáo đánh giá tác động môi trường đối với hoạt động thẩm định do cơ quan trung ương thực hiện?",
+      "question_type": "factoid",
+      "ground_truth_answer": "Bộ Tài chính.",
+      "evidence_ids": [
+        "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d"
+      ],
+      "law_id": "law:bvmt_2020",
+      "law_name": "Luật Bảo vệ môi trường 2020",
+      "document_number": "72/2020/QH14",
+      "expected_article_count": 171,
+      "source_dataset": "NamSyntax/Vietnamese-Legal-QA-RAG",
+      "official_source_url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160"
+    }
+  ]
+}

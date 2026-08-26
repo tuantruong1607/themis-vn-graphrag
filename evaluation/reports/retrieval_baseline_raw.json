@@ -1,0 +1,2826 @@
+{
+  "metadata": {
+    "benchmark_name": "VietLegal-GraphRAG-60-Golden-Benchmark",
+    "benchmark_version": "1.0.0",
+    "evaluated_at": "2026-08-26T13:27:47.871688+00:00",
+    "total_questions": 60,
+    "top_k": 5
+  },
+  "summary": {
+    "vector": {
+      "overall_answerable": {
+        "count": 40,
+        "hit_at_1": 0.825,
+        "hit_at_3": 0.95,
+        "hit_at_5": 0.95,
+        "mrr": 0.8791666666666668
+      },
+      "factoid": {
+        "count": 20,
+        "hit_at_1": 0.85,
+        "hit_at_3": 0.95,
+        "hit_at_5": 0.95,
+        "mrr": 0.8833333333333334
+      },
+      "multihop": {
+        "count": 20,
+        "hit_at_1": 0.8,
+        "hit_at_3": 0.95,
+        "hit_at_5": 0.95,
+        "all_required_at_5": 0.8,
+        "mrr": 0.875
+      },
+      "unanswerable": {
+        "count": 20,
+        "avg_top_similarity": 0.7937391519546508
+      },
+      "latency_ms": {
+        "mean": 443.45,
+        "p50": 369.0,
+        "p95": 527.0999999999999
+      }
+    },
+    "vector_cypher": {
+      "overall_answerable": {
+        "count": 40,
+        "hit_at_1": 0.1,
+        "hit_at_3": 0.75,
+        "hit_at_5": 0.85,
+        "mrr": 0.40166666666666667
+      },
+      "factoid": {
+        "count": 20,
+        "hit_at_1": 0.15,
+        "hit_at_3": 0.7,
+        "hit_at_5": 0.85,
+        "mrr": 0.41583333333333333
+      },
+      "multihop": {
+        "count": 20,
+        "hit_at_1": 0.05,
+        "hit_at_3": 0.8,
+        "hit_at_5": 0.85,
+        "all_required_at_5": 0.65,
+        "mrr": 0.38749999999999996
+      },
+      "unanswerable": {
+        "count": 20,
+        "avg_top_similarity": 0.7049300000000001
+      },
+      "latency_ms": {
+        "mean": 591.5,
+        "p50": 563.5,
+        "p95": 744.65
+      }
+    }
+  },
+  "results_by_case": [
+    {
+      "row_id": 2,
+      "question": "Sự khác biệt cơ bản về tính chất áp dụng giữa quy chuẩn kỹ thuật môi trường và tiêu chuẩn môi trường là gì?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306",
+        "sha256:0ebba54e7cc4026d46cdaf5c3ff6810590a1ba4061bf5bf990220ed578d2a353"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306",
+          "sha256:fc6c1b39c9dd417d3b366ecbbacb1590232e27fcdaac25c6abc0251537a2364a",
+          "sha256:0ebba54e7cc4026d46cdaf5c3ff6810590a1ba4061bf5bf990220ed578d2a353",
+          "sha256:3a6939f139069807f902433ff29a4fe14d982466bc4e3af79982b36ad70ca36c",
+          "sha256:c349b9690eac3927658adc02f7be133e1fc812457cf129eb98e5ee3fd138c8da"
+        ],
+        "top_score": 0.8052376508712769,
+        "latency_ms": 3623,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:0d17e28a1f7a392678165d4cf9442ada74901cb81619bc84bdabe4dd49973215",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b",
+          "sha256:8966b467b539a6d991df0105ea63ad1594d7c9ce210c9e5ec6886d7bf32c05ec",
+          "sha256:7adf0a094e8a0d25ed6ce4b30a5dc3d242ebed8c05091b25d880b76d1b52f12a"
+        ],
+        "top_score": 0.6499,
+        "latency_ms": 2456,
+        "entities_count": 33,
+        "relations_count": 48,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 4,
+      "question": "Hạn ngạch phát thải khí nhà kính được tính theo đơn vị cụ thể nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2",
+          "sha256:0b6022308e924f82775f6d6e406f8f7700de957ce1c8e0391d3785e928006d58",
+          "sha256:722050dca9e9e94a023065a97a11ddef012db78f09629c55f26e6650bd13c90b",
+          "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+        ],
+        "top_score": 0.841380774974823,
+        "latency_ms": 360,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:0b6022308e924f82775f6d6e406f8f7700de957ce1c8e0391d3785e928006d58",
+          "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2",
+          "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+          "sha256:722050dca9e9e94a023065a97a11ddef012db78f09629c55f26e6650bd13c90b",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8"
+        ],
+        "top_score": 0.7408,
+        "latency_ms": 502,
+        "entities_count": 26,
+        "relations_count": 66,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 8,
+      "question": "Nội dung bảo vệ môi trường nước mặt bao gồm những hoạt động chính nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:5ba0f5279903ce8788eb217779c16be4df277b6ec3be79472e3aca6eac3da198"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:012feaad7db8349a25abc0814d30266e225104ca01135ea9dd25f8923832299a",
+          "sha256:922d9f09f8373c4baa9fd5917b34c6b7389ad9aed8ba55ca6907156406667fbb",
+          "sha256:5ba0f5279903ce8788eb217779c16be4df277b6ec3be79472e3aca6eac3da198",
+          "sha256:cc88d31d81953ff0c0acd842a8f4a6b4da9b5bb6f46c6f408ae769f51c158449",
+          "sha256:9ab2b788cbffaa7e59db6b21c6363bdb070e1d30fc6e8656e0fbbc918fc28d9a"
+        ],
+        "top_score": 0.8326992988586426,
+        "latency_ms": 344,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b",
+          "sha256:409716abb7f551b15c665f185630473ddada5d652fb060dc897114ac95f7b6f3",
+          "sha256:562727e8394274cb3f3f828c26ea5c6b8904c72457b74f275afdbf904fb7f393",
+          "sha256:922d9f09f8373c4baa9fd5917b34c6b7389ad9aed8ba55ca6907156406667fbb",
+          "sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5"
+        ],
+        "top_score": 0.7371,
+        "latency_ms": 480,
+        "entities_count": 39,
+        "relations_count": 99,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 9,
+      "question": "Trong trường hợp môi trường nước mặt được công bố là không còn khả năng chịu tải, một dự án đầu tư mới xả nước thải trực tiếp vẫn có thể được cấp giấy phép môi trường nếu đáp ứng điều kiện gì?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+          "sha256:9e8b7a5f25f9eccbcbb6d30cef5b10404b20abc48c7cd2be1cc32586999d5770",
+          "sha256:1fd7267a45cab74b653b2e2d1bad0e82f17fb90279bb70c2eefe5b5ed590c5c1",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f"
+        ],
+        "top_score": 0.8367985486984253,
+        "latency_ms": 345,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:407f6e3350c56b9a526355c6e6c404a19178a7a6e3e3d63cabe186c2d54ad1eb",
+          "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f"
+        ],
+        "top_score": 0.7438,
+        "latency_ms": 488,
+        "entities_count": 38,
+        "relations_count": 189,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 10,
+      "question": "Cơ quan nào có trách nhiệm xây dựng kế hoạch quản lý chất lượng môi trường nước mặt đối với sông, hồ liên tỉnh và kế hoạch này phải phù hợp với quy hoạch nào?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:eb144cdd7eac20fd7593f467e6ff1aa06f09f1eb32bef9afbf74718596778c67",
+        "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a",
+          "sha256:eb144cdd7eac20fd7593f467e6ff1aa06f09f1eb32bef9afbf74718596778c67",
+          "sha256:f140e7ff3ae3140cb528ff2b94380102443e2f48d113651211603dd5f5acf9d3",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e"
+        ],
+        "top_score": 0.8755260109901428,
+        "latency_ms": 352,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:b55e3db88e6282f765a13342171ea2046d47f90aa4afa22eb4a4ea3f65753b2e",
+          "sha256:eb144cdd7eac20fd7593f467e6ff1aa06f09f1eb32bef9afbf74718596778c67",
+          "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a",
+          "sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419",
+          "sha256:d3be540f44cccf214ebec8196c2a67a4c30628d33c7dede625881819d5f2343a"
+        ],
+        "top_score": 0.6936,
+        "latency_ms": 523,
+        "entities_count": 23,
+        "relations_count": 131,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 12,
+      "question": "Kế hoạch quản lý chất lượng môi trường nước mặt được lập theo thời kỳ bao nhiêu năm?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e",
+          "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663",
+          "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a",
+          "sha256:002a6e75e32334025dc8c908a421c57c8f23a1a693b3040a7b1fa591b38c4a0c",
+          "sha256:7bc4f6c02efdcd8853a69f063a26ebe6e55ab31865087d91eca23aa61fd550fa"
+        ],
+        "top_score": 0.8625669479370117,
+        "latency_ms": 353,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663",
+          "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a"
+        ],
+        "top_score": 0.7238,
+        "latency_ms": 480,
+        "entities_count": 16,
+        "relations_count": 74,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 14,
+      "question": "Thời hạn của Kế hoạch quốc gia về quản lý chất lượng môi trường không khí được quy định là bao nhiêu năm?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663",
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e",
+          "sha256:002a6e75e32334025dc8c908a421c57c8f23a1a693b3040a7b1fa591b38c4a0c",
+          "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2",
+          "sha256:12b262fec76e6afd56eb0f0478c7b1d05b10cdbcf438a151831260230f067485"
+        ],
+        "top_score": 0.8892640471458435,
+        "latency_ms": 374,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b",
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e",
+          "sha256:0b6022308e924f82775f6d6e406f8f7700de957ce1c8e0391d3785e928006d58"
+        ],
+        "top_score": 0.7425,
+        "latency_ms": 444,
+        "entities_count": 18,
+        "relations_count": 54,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 17,
+      "question": "Mức kinh phí cụ thể mà Nhà nước chi trả để phục hồi môi trường đất bị ô nhiễm do lịch sử để lại là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:10cd4c2f85576fbaebc5ee3c0db0f1cb5c76c345bcb6b13da06a4586ef51c594"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:8f97f57a700cdcbf7eafdf2ede2edff258f8c3642a1865c88f5ab4dce651383c",
+          "sha256:10cd4c2f85576fbaebc5ee3c0db0f1cb5c76c345bcb6b13da06a4586ef51c594",
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7",
+          "sha256:51c9ddb26d0ef54c8015e959ce69b26b99c5c7c74e9f0c98de12842dac0e0081",
+          "sha256:70a9a07e3ba36e51529287623f7960aa328f6582978cb75324ab7eb2f3c30c7c"
+        ],
+        "top_score": 0.8143125772476196,
+        "latency_ms": 359,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:a1da2a3cd130dc1b186fc2d18d856b2ba7f3f607eba593acaf3d00db236b7376",
+          "sha256:8f97f57a700cdcbf7eafdf2ede2edff258f8c3642a1865c88f5ab4dce651383c",
+          "sha256:10cd4c2f85576fbaebc5ee3c0db0f1cb5c76c345bcb6b13da06a4586ef51c594",
+          "sha256:70a9a07e3ba36e51529287623f7960aa328f6582978cb75324ab7eb2f3c30c7c",
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+        ],
+        "top_score": 0.6911,
+        "latency_ms": 405,
+        "entities_count": 22,
+        "relations_count": 52,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 23,
+      "question": "Mức phí cụ thể mà cơ quan xây dựng quy hoạch phải nộp cho Bộ Tài nguyên và Môi trường để lấy ý kiến bằng văn bản về nội dung đánh giá môi trường chiến lược là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:a953321c6d8d302ab721982b8eff589790f28cbf321589e228f9f32f92ace884"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:a953321c6d8d302ab721982b8eff589790f28cbf321589e228f9f32f92ace884",
+          "sha256:77785831084218c2f1b6578f1935cfd77ff5c07dd64a39740de9cc8983a3acf9",
+          "sha256:b55e3db88e6282f765a13342171ea2046d47f90aa4afa22eb4a4ea3f65753b2e",
+          "sha256:9cc29937071d1c9ea1738d43905b08f566938adaf8cba7e457ca594a57a0cbab",
+          "sha256:9b53d858790ea466dfa9719ef943194fee5bd55b99f14d74a89017a5a14d20b0"
+        ],
+        "top_score": 0.842666745185852,
+        "latency_ms": 336,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:b55e3db88e6282f765a13342171ea2046d47f90aa4afa22eb4a4ea3f65753b2e",
+          "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db",
+          "sha256:a953321c6d8d302ab721982b8eff589790f28cbf321589e228f9f32f92ace884",
+          "sha256:9b53d858790ea466dfa9719ef943194fee5bd55b99f14d74a89017a5a14d20b0"
+        ],
+        "top_score": 0.7539,
+        "latency_ms": 480,
+        "entities_count": 18,
+        "relations_count": 160,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "row_id": 27,
+      "question": "Cơ quan nào có thẩm quyền phê duyệt báo cáo đánh giá sơ bộ tác động môi trường cho dự án nhóm I?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:77785831084218c2f1b6578f1935cfd77ff5c07dd64a39740de9cc8983a3acf9"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:77785831084218c2f1b6578f1935cfd77ff5c07dd64a39740de9cc8983a3acf9",
+          "sha256:c86d6181caf017bbac5ba68d0efab784e6fe3d9fcb4e52f27675c0c4544aac70"
+        ],
+        "top_score": 0.8124444484710693,
+        "latency_ms": 310,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.25
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:77785831084218c2f1b6578f1935cfd77ff5c07dd64a39740de9cc8983a3acf9",
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d"
+        ],
+        "top_score": 0.8332,
+        "latency_ms": 466,
+        "entities_count": 20,
+        "relations_count": 73,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 30,
+      "question": "Hồ sơ đề nghị thẩm định báo cáo đánh giá tác động môi trường bao gồm những tài liệu gì?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:2daf65e0763ef821ea36436c89a3bb2ca42e59659275247273d2386e0ea5be91"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:2daf65e0763ef821ea36436c89a3bb2ca42e59659275247273d2386e0ea5be91",
+          "sha256:562727e8394274cb3f3f828c26ea5c6b8904c72457b74f275afdbf904fb7f393",
+          "sha256:9cc29937071d1c9ea1738d43905b08f566938adaf8cba7e457ca594a57a0cbab",
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb"
+        ],
+        "top_score": 0.8747409582138062,
+        "latency_ms": 751,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:2daf65e0763ef821ea36436c89a3bb2ca42e59659275247273d2386e0ea5be91",
+          "sha256:407fa76e7612615ac406e058f521e55670bda654ef5d042c40a64d9da85a33b6",
+          "sha256:9cc29937071d1c9ea1738d43905b08f566938adaf8cba7e457ca594a57a0cbab"
+        ],
+        "top_score": 0.7866,
+        "latency_ms": 564,
+        "entities_count": 22,
+        "relations_count": 96,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 31,
+      "question": "Trong trường hợp dự án đầu tư thuộc danh mục bí mật nhà nước, chủ đầu tư cần thực hiện tham vấn ý kiến chuyên gia trong bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:1dac2070a4648e4f11922065262e10107900cd57b8c7efe6dc33e1b403b8f886"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:1dac2070a4648e4f11922065262e10107900cd57b8c7efe6dc33e1b403b8f886",
+          "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74",
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf"
+        ],
+        "top_score": 0.7704783082008362,
+        "latency_ms": 333,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f",
+          "sha256:1dac2070a4648e4f11922065262e10107900cd57b8c7efe6dc33e1b403b8f886",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc"
+        ],
+        "top_score": 0.6997,
+        "latency_ms": 1000,
+        "entities_count": 24,
+        "relations_count": 107,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 32,
+      "question": "Chuyên gia có bằng thạc sĩ cần có bao nhiêu năm kinh nghiệm công tác để trở thành thành viên hội đồng thẩm định báo cáo đánh giá tác động môi trường?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74",
+          "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:1df500487a03aac7233d5af4182fb78f8926840cbcdf8f761ddd61ba091cdb98"
+        ],
+        "top_score": 0.8119640350341797,
+        "latency_ms": 363,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:1df500487a03aac7233d5af4182fb78f8926840cbcdf8f761ddd61ba091cdb98",
+          "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171"
+        ],
+        "top_score": 0.6798,
+        "latency_ms": 485,
+        "entities_count": 24,
+        "relations_count": 182,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 34,
+      "question": "Thời hạn thẩm định báo cáo đánh giá tác động môi trường đối với dự án đầu tư nhóm I được quy định là bao nhiêu ngày?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f",
+          "sha256:8333639f8ad565a4ba773c074fc6d044d7210d1c3ab2e6312e0cda06feeab9ff",
+          "sha256:12b262fec76e6afd56eb0f0478c7b1d05b10cdbcf438a151831260230f067485",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+        ],
+        "top_score": 0.8127135634422302,
+        "latency_ms": 329,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:8333639f8ad565a4ba773c074fc6d044d7210d1c3ab2e6312e0cda06feeab9ff",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f"
+        ],
+        "top_score": 0.7781,
+        "latency_ms": 448,
+        "entities_count": 25,
+        "relations_count": 133,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "row_id": 36,
+      "question": "Đối với dự án đầu tư nằm trên địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên, cơ quan nào có thẩm quyền thẩm định báo cáo đánh giá tác động môi trường và thời hạn ra quyết định phê duyệt là bao lâu kể từ khi nhận được báo cáo đã chỉnh sửa?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+        "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:8333639f8ad565a4ba773c074fc6d044d7210d1c3ab2e6312e0cda06feeab9ff",
+          "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616"
+        ],
+        "top_score": 0.829177975654602,
+        "latency_ms": 379,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+          "sha256:8333639f8ad565a4ba773c074fc6d044d7210d1c3ab2e6312e0cda06feeab9ff",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:ce22497687f06b69e24706165534f89bcd3c0e3cdc0a788dd67f7f5f8f4ff64e"
+        ],
+        "top_score": 0.7902,
+        "latency_ms": 571,
+        "entities_count": 24,
+        "relations_count": 153,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 38,
+      "question": "Đối với dự án không thuộc bí mật nhà nước do Bộ Tài nguyên và Môi trường thẩm định, các cơ quan hành chính địa phương nào sẽ nhận được quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616",
+          "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+        ],
+        "top_score": 0.8504582643508911,
+        "latency_ms": 404,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494",
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb"
+        ],
+        "top_score": 0.839,
+        "latency_ms": 582,
+        "entities_count": 22,
+        "relations_count": 122,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 41,
+      "question": "Hồ sơ đề nghị cấp giấy phép môi trường bao gồm những loại giấy tờ và tài liệu pháp lý cụ thể nào?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:407f6e3350c56b9a526355c6e6c404a19178a7a6e3e3d63cabe186c2d54ad1eb"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:4a27a40401d4c5cfbcea351ef5318d3b721a30619bade0c48e78a06fd97ba43d",
+          "sha256:2daf65e0763ef821ea36436c89a3bb2ca42e59659275247273d2386e0ea5be91",
+          "sha256:53b09559c6e351efe61473df144880be34834392e08652f56f3f35613dc7ca3f",
+          "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f",
+          "sha256:59524ddebfa114be8ebb8690a4c191df7fa36aeafddafa2faf35910e16f5e168"
+        ],
+        "top_score": 0.7908472418785095,
+        "latency_ms": 417,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db",
+          "sha256:8fca599c9cb7af9626c5f56989c39a2c8878b88b24424042221f194838e0fd63",
+          "sha256:407f6e3350c56b9a526355c6e6c404a19178a7a6e3e3d63cabe186c2d54ad1eb",
+          "sha256:59524ddebfa114be8ebb8690a4c191df7fa36aeafddafa2faf35910e16f5e168",
+          "sha256:ebb114d5424a18359a04ccb9b61265e3b7961ba7b4b1333550223af4d69feac6"
+        ],
+        "top_score": 0.666,
+        "latency_ms": 729,
+        "entities_count": 26,
+        "relations_count": 140,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 44,
+      "question": "Trong trường hợp Quy hoạch bảo vệ môi trường quốc gia chưa được cơ quan nhà nước có thẩm quyền ban hành, việc cấp giấy phép môi trường dựa trên những căn cứ nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:4754c3906160c68adc0045cf6a3f33a4144477a706fbea58ea0b63d8a3632ba9"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:4754c3906160c68adc0045cf6a3f33a4144477a706fbea58ea0b63d8a3632ba9",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a",
+          "sha256:4a27a40401d4c5cfbcea351ef5318d3b721a30619bade0c48e78a06fd97ba43d"
+        ],
+        "top_score": 0.8648877143859863,
+        "latency_ms": 350,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:8fca599c9cb7af9626c5f56989c39a2c8878b88b24424042221f194838e0fd63",
+          "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b",
+          "sha256:4754c3906160c68adc0045cf6a3f33a4144477a706fbea58ea0b63d8a3632ba9",
+          "sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5",
+          "sha256:7b8eb6cdeb2e46b31bc9b9c229cea98c1f9164ff22cb1e80cb94b3780abe7fe8"
+        ],
+        "top_score": 0.7783,
+        "latency_ms": 621,
+        "entities_count": 31,
+        "relations_count": 212,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 46,
+      "question": "Đối với dự án đầu tư thực hiện theo nhiều giai đoạn và có nhiều hạng mục phát sinh chất thải, việc cấp và tích hợp giấy phép môi trường được thực hiện như thế nào?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f",
+          "sha256:9e8b7a5f25f9eccbcbb6d30cef5b10404b20abc48c7cd2be1cc32586999d5770",
+          "sha256:660806659286e31d458bc649065fac240bda723270501c695767bd0d3c634c03",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf"
+        ],
+        "top_score": 0.8510526418685913,
+        "latency_ms": 369,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:407f6e3350c56b9a526355c6e6c404a19178a7a6e3e3d63cabe186c2d54ad1eb",
+          "sha256:c2dd29fa69f28fa0a6f1900e6353a02098ee97dec63db898da17a8a88db9c67f",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:8376dd0edfdc572c54157271b59fcc7d2b1e6f869e93df91dcbde5a92184a332",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc"
+        ],
+        "top_score": 0.7374,
+        "latency_ms": 577,
+        "entities_count": 36,
+        "relations_count": 163,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 49,
+      "question": "Trong trường hợp một dự án có hoạt động xả nước thải vào công trình thủy lợi, quy trình lấy ý kiến và thành phần hội đồng thẩm định được quy định phối hợp như thế nào?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+        "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616",
+          "sha256:21c4a3ec823fd7aa3f0416ed8f9314c20e4a52c889b37129e6722a2ea25eeb5a"
+        ],
+        "top_score": 0.8431169390678406,
+        "latency_ms": 331,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:1c8f1709fd506286c60b386f888bdf9e2adb0a51e68282ff9efc2958e67993dc",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616"
+        ],
+        "top_score": 0.6512,
+        "latency_ms": 609,
+        "entities_count": 39,
+        "relations_count": 157,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 52,
+      "question": "Trong trường hợp dự án đầu tư có nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất, chủ dự án phải gửi báo cáo kết quả vận hành thử nghiệm vào thời điểm nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:04ddc6b14782b12826fdb0fe557297a378f5ae0de083b4433e86761b0ef5b43e",
+          "sha256:7a04442295632a9131bafda712b8e622418883b809fc618f330530be08d18a66",
+          "sha256:c349b9690eac3927658adc02f7be133e1fc812457cf129eb98e5ee3fd138c8da",
+          "sha256:ac39315b3329a55a31c7b5251f484dd3ae154ce937183571e72dfa55b0511616"
+        ],
+        "top_score": 0.8372342586517334,
+        "latency_ms": 378,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:817664ef18fbe11c9135d27448dbeee8919507f223b2309ab048cb8e042f9960",
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f",
+          "sha256:04ddc6b14782b12826fdb0fe557297a378f5ae0de083b4433e86761b0ef5b43e"
+        ],
+        "top_score": 0.6535,
+        "latency_ms": 475,
+        "entities_count": 27,
+        "relations_count": 71,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 61,
+      "question": "Mức xử phạt hành chính cụ thể đối với chủ đầu tư hạ tầng cụm công nghiệp khi không bố trí ít nhất một nhân sự phụ trách bảo vệ môi trường là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+          "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171",
+          "sha256:3436b0e934968ad1fe5d2949a118dc394aebb46c4fba5a94f8ca7fb30cc27d74",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:6456f6c58be5262fe8e28d0742afe3086b39a7d70247914ea16077389f503879"
+        ],
+        "top_score": 0.7982556819915771,
+        "latency_ms": 525,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6456f6c58be5262fe8e28d0742afe3086b39a7d70247914ea16077389f503879",
+          "sha256:3b83cefb035555d9eb1c8c68d9f3d9099263a6678446790da63c3c9bd8feb171",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:f3d39eb4f7a26e3e8c8ec00a06e47fe5cedbb5281ce2e47b1b3346c7e20dbc66",
+          "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d"
+        ],
+        "top_score": 0.655,
+        "latency_ms": 608,
+        "entities_count": 27,
+        "relations_count": 141,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 64,
+      "question": "Tổ chức, cá nhân sản xuất, nhập khẩu sản phẩm có giá trị tái chế có những lựa chọn nào để thực hiện trách nhiệm tái chế và nghĩa vụ báo cáo tương ứng là gì?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:68647dadb38810d7bec385cc9416f5cf81a8a328884a3d81da81c2a8e426fb98"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:68647dadb38810d7bec385cc9416f5cf81a8a328884a3d81da81c2a8e426fb98",
+          "sha256:6c81a36657175109e7fb33fcb29bb056bd66c45f32c7d5e2d443c0ce4bed14d8",
+          "sha256:df59f32362ae6ce95856f190b0dc686202cf31e3f2469adb621505daeded3a10",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:109edab45a8e7c7975b2e5fbaa979214307020bc29ea12faf712074e3851bab9"
+        ],
+        "top_score": 0.7912136912345886,
+        "latency_ms": 384,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6c81a36657175109e7fb33fcb29bb056bd66c45f32c7d5e2d443c0ce4bed14d8",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:1557620139b152ea14bdd34b3718c44f9caf2da667bed904aabea2420b258aa2",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb"
+        ],
+        "top_score": 0.6839,
+        "latency_ms": 757,
+        "entities_count": 53,
+        "relations_count": 188,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 81,
+      "question": "Mức xử phạt hành chính cụ thể là bao nhiêu đối với hành vi hộ gia đình tại nông thôn đổ chất thải xây dựng xuống sông ngòi làm ảnh hưởng cảnh quan?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:93f7648289be5f76c812949f4b8083c92698a3012a1783f86702a3037349990f"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:93f7648289be5f76c812949f4b8083c92698a3012a1783f86702a3037349990f",
+          "sha256:f3d39eb4f7a26e3e8c8ec00a06e47fe5cedbb5281ce2e47b1b3346c7e20dbc66",
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37"
+        ],
+        "top_score": 0.7879130840301514,
+        "latency_ms": 368,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:93f7648289be5f76c812949f4b8083c92698a3012a1783f86702a3037349990f",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0"
+        ],
+        "top_score": 0.727,
+        "latency_ms": 600,
+        "entities_count": 47,
+        "relations_count": 171,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 84,
+      "question": "Trong nội dung của phương án cải tạo, phục hồi môi trường, những thông tin nào liên quan đến kế hoạch thời gian và dự toán tài chính cần được quy định?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:660806659286e31d458bc649065fac240bda723270501c695767bd0d3c634c03"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:660806659286e31d458bc649065fac240bda723270501c695767bd0d3c634c03",
+          "sha256:51c9ddb26d0ef54c8015e959ce69b26b99c5c7c74e9f0c98de12842dac0e0081",
+          "sha256:114138af173073c2d46b8125b30ba3d463aa3892df9a9de3cd080dcb3080346d",
+          "sha256:9cc29937071d1c9ea1738d43905b08f566938adaf8cba7e457ca594a57a0cbab",
+          "sha256:b5ef904dcd8a60bffe854bdbba03f96bc2e9d65770342c612bef070f642c0fad"
+        ],
+        "top_score": 0.8112502098083496,
+        "latency_ms": 354,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:b55e3db88e6282f765a13342171ea2046d47f90aa4afa22eb4a4ea3f65753b2e",
+          "sha256:660806659286e31d458bc649065fac240bda723270501c695767bd0d3c634c03",
+          "sha256:51c9ddb26d0ef54c8015e959ce69b26b99c5c7c74e9f0c98de12842dac0e0081",
+          "sha256:8333639f8ad565a4ba773c074fc6d044d7210d1c3ab2e6312e0cda06feeab9ff",
+          "sha256:343ff7239e16633b3075c63d37ebb6a6893a348d11a7b5fa4a5762278956ae1a"
+        ],
+        "top_score": 0.6154,
+        "latency_ms": 588,
+        "entities_count": 23,
+        "relations_count": 67,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 86,
+      "question": "Cơ quan nào có trách nhiệm chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ để hướng dẫn và tổ chức thực hiện các yêu cầu về bảo vệ môi trường trong quản lý chất ô nhiễm khó phân hủy?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:5275ec9c7e8b1640ce3b3c70307c08627a2233ddf0080f24b4946e45bd8b4f98"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:86332a34cc5cc1e020c5ac286d6fbe8798d8cb15ce36efde3f0c4a4775513177",
+          "sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0"
+        ],
+        "top_score": 0.8594653606414795,
+        "latency_ms": 485,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a",
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006",
+          "sha256:34fe5068960645a1d44cac3c8c8d564ce632a65524ddcf2ebbf50815286428e5",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4"
+        ],
+        "top_score": 0.7673,
+        "latency_ms": 742,
+        "entities_count": 31,
+        "relations_count": 268,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 89,
+      "question": "Thời hạn cụ thể để cơ quan có thẩm quyền tiến hành kiểm tra việc ký quỹ bảo vệ môi trường của doanh nghiệp nhập khẩu phế liệu là bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:817664ef18fbe11c9135d27448dbeee8919507f223b2309ab048cb8e042f9960"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:073286629eaea0adb8856df55c0265086ef360811ee06d82d77c0943c96ccb16",
+          "sha256:12b262fec76e6afd56eb0f0478c7b1d05b10cdbcf438a151831260230f067485",
+          "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+        ],
+        "top_score": 0.8032100796699524,
+        "latency_ms": 396,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf",
+          "sha256:073286629eaea0adb8856df55c0265086ef360811ee06d82d77c0943c96ccb16",
+          "sha256:12b262fec76e6afd56eb0f0478c7b1d05b10cdbcf438a151831260230f067485",
+          "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787"
+        ],
+        "top_score": 0.6829,
+        "latency_ms": 510,
+        "entities_count": 23,
+        "relations_count": 167,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 92,
+      "question": "Cơ quan nào có thẩm quyền ban hành danh mục chất thải nguy hại và quy định yêu cầu kỹ thuật đối với phương tiện vận chuyển chất thải rắn sinh hoạt?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:b6479d784c22ebd8eb301cfb98ddc3ed24372aad50d05034780c4f528608c1ca"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:b6479d784c22ebd8eb301cfb98ddc3ed24372aad50d05034780c4f528608c1ca",
+          "sha256:109edab45a8e7c7975b2e5fbaa979214307020bc29ea12faf712074e3851bab9",
+          "sha256:7a51d316d6a87d96b42b842e8924c4c37a9ac04562ad717505d116c29d5fb3f1",
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37"
+        ],
+        "top_score": 0.8211601972579956,
+        "latency_ms": 391,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b",
+          "sha256:b6479d784c22ebd8eb301cfb98ddc3ed24372aad50d05034780c4f528608c1ca"
+        ],
+        "top_score": 0.7555,
+        "latency_ms": 559,
+        "entities_count": 30,
+        "relations_count": 174,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "row_id": 94,
+      "question": "Nội dung chính của kiểm toán môi trường đối với cơ sở sản xuất, kinh doanh, dịch vụ bao gồm những gì?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:21aa2e4300637e789a894c2baa7ea66d9a157df739b22bcdff776038220301f1"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:21aa2e4300637e789a894c2baa7ea66d9a157df739b22bcdff776038220301f1",
+          "sha256:5add5c632eb8f03ba394fb82dbd813d3f3e5ed1094e2a3a7389a398fe7027050",
+          "sha256:df59f32362ae6ce95856f190b0dc686202cf31e3f2469adb621505daeded3a10",
+          "sha256:89ff118bbf7ed952f79ea2856992fb801ae145ba008e81809b6fea3612296382",
+          "sha256:6e57a66a59a496ca04a43f348b9a897ba1d6bde0ab60614d74dc72bf33768f98"
+        ],
+        "top_score": 0.8576990962028503,
+        "latency_ms": 427,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:21aa2e4300637e789a894c2baa7ea66d9a157df739b22bcdff776038220301f1",
+          "sha256:1557620139b152ea14bdd34b3718c44f9caf2da667bed904aabea2420b258aa2",
+          "sha256:5add5c632eb8f03ba394fb82dbd813d3f3e5ed1094e2a3a7389a398fe7027050",
+          "sha256:8966b467b539a6d991df0105ea63ad1594d7c9ce210c9e5ec6886d7bf32c05ec"
+        ],
+        "top_score": 0.7372,
+        "latency_ms": 500,
+        "entities_count": 55,
+        "relations_count": 135,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 98,
+      "question": "Việc lựa chọn cơ sở xử lý chất thải rắn sinh hoạt của Ủy ban nhân dân các cấp được thực hiện như thế nào và loại hình đầu tư nào không được khuyến khích?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:7a51d316d6a87d96b42b842e8924c4c37a9ac04562ad717505d116c29d5fb3f1"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:76fd2409d62b63bc3667723647bd92a5f5f0cd48548eea8a17cd6ac3a78ba462",
+          "sha256:7a51d316d6a87d96b42b842e8924c4c37a9ac04562ad717505d116c29d5fb3f1",
+          "sha256:435631cc611e2130afb8c00d3a508b559dd9afa64e3ef2c6466ae2465c241a56",
+          "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37"
+        ],
+        "top_score": 0.8461920022964478,
+        "latency_ms": 336,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:7a51d316d6a87d96b42b842e8924c4c37a9ac04562ad717505d116c29d5fb3f1",
+          "sha256:76fd2409d62b63bc3667723647bd92a5f5f0cd48548eea8a17cd6ac3a78ba462"
+        ],
+        "top_score": 0.8045,
+        "latency_ms": 563,
+        "entities_count": 31,
+        "relations_count": 144,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "row_id": 102,
+      "question": "Phương tiện vận chuyển chất thải rắn công nghiệp thông thường phải xử lý cần đáp ứng những yêu cầu gì về thiết bị và vận hành?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68",
+          "sha256:f6a856b54f27be00ed048fab81daebfb0c2f331bf423ba7a67025d9daf3ce8b9",
+          "sha256:cb209cbd1a551a488381de778b1ce00cb853eee7e85c92108852fb2e5d45483c",
+          "sha256:04ddc6b14782b12826fdb0fe557297a378f5ae0de083b4433e86761b0ef5b43e",
+          "sha256:435631cc611e2130afb8c00d3a508b559dd9afa64e3ef2c6466ae2465c241a56"
+        ],
+        "top_score": 0.8369594812393188,
+        "latency_ms": 352,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:132435439902510e24a618d34165c76ab0114d65edfb405e521a5cb447496f37",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:1557620139b152ea14bdd34b3718c44f9caf2da667bed904aabea2420b258aa2",
+          "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68",
+          "sha256:29dde8fa94b43edb5fa553faec1a482f4f8644be54a4da688c1f8589fd194d05"
+        ],
+        "top_score": 0.7013,
+        "latency_ms": 525,
+        "entities_count": 48,
+        "relations_count": 176,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.25
+        }
+      }
+    },
+    {
+      "row_id": 107,
+      "question": "Mức tiền ký quỹ bảo vệ môi trường cụ thể cho hoạt động chôn lấp chất thải nguy hại được quy định là bao nhiêu triệu đồng?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:569d086ac6e96f927ce4faae520a5b507d88390860392388f535b911b7842080",
+          "sha256:a1a5c45cf9974c76b8fb0e0372c430598a42420dd0ff13d2e3fbe576d0a5e303",
+          "sha256:7db9370f6edb31f5b282a1c8f258b6b30ae9c7f164d8176b5cbff39795f1ff68",
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7",
+          "sha256:51c9ddb26d0ef54c8015e959ce69b26b99c5c7c74e9f0c98de12842dac0e0081"
+        ],
+        "top_score": 0.821178674697876,
+        "latency_ms": 431,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:012feaad7db8349a25abc0814d30266e225104ca01135ea9dd25f8923832299a",
+          "sha256:5cea971c6cf24b7c99f883ab5292c1729c138e5e43e696b5024ce3faf68050fb",
+          "sha256:a1a5c45cf9974c76b8fb0e0372c430598a42420dd0ff13d2e3fbe576d0a5e303",
+          "sha256:7db9370f6edb31f5b282a1c8f258b6b30ae9c7f164d8176b5cbff39795f1ff68",
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7"
+        ],
+        "top_score": 0.6702,
+        "latency_ms": 558,
+        "entities_count": 30,
+        "relations_count": 110,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 108,
+      "question": "Hệ thống thu gom, xử lý nước thải tại các khu dân cư tập trung mới phải được thiết kế như thế nào so với hệ thống thoát nước mưa?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:c143a1f439a4443908009e367ecc90f7f408a37d37132ef0a4b08173a533e83b"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:76a230cfe9c7e52c646d6861ec4bb54eb30539d492c2291f01826816e475c785",
+          "sha256:6d08a4c1920652815cc9857274dc2f7539d40c6a413168b16aae22d417259a45",
+          "sha256:c143a1f439a4443908009e367ecc90f7f408a37d37132ef0a4b08173a533e83b",
+          "sha256:3c8c6456c5d5c9ddaaa61e36dbe4e10a986200fa7371c6e2bde91ebb6679c7a5",
+          "sha256:922d9f09f8373c4baa9fd5917b34c6b7389ad9aed8ba55ca6907156406667fbb"
+        ],
+        "top_score": 0.7829509973526001,
+        "latency_ms": 500,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6d08a4c1920652815cc9857274dc2f7539d40c6a413168b16aae22d417259a45",
+          "sha256:c143a1f439a4443908009e367ecc90f7f408a37d37132ef0a4b08173a533e83b",
+          "sha256:1557620139b152ea14bdd34b3718c44f9caf2da667bed904aabea2420b258aa2",
+          "sha256:7adf0a094e8a0d25ed6ce4b30a5dc3d242ebed8c05091b25d880b76d1b52f12a",
+          "sha256:922d9f09f8373c4baa9fd5917b34c6b7389ad9aed8ba55ca6907156406667fbb"
+        ],
+        "top_score": 0.6662,
+        "latency_ms": 565,
+        "entities_count": 48,
+        "relations_count": 114,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 109,
+      "question": "Ủy ban nhân dân cấp tỉnh có những trách nhiệm cụ thể nào trong việc quản lý nước thải theo nội dung Điều 86?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:bfee00d4d2ff53bf60ab808b642321a5823ff7be68e87f5721f74af005dca91e"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419",
+          "sha256:39dad432e140664f3d9ce563ba7a426bb315d8581ffd4d39996495d37f99a58a",
+          "sha256:65d92f90aebb63f7489a8384d39e2d54f9f4e5e67fc7d09990b2c839c6a384d8",
+          "sha256:aa4e4cbd9ee33ffbb9432747ecde19cc73a135c250a288e4bce60f6b2a99dbc0",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665"
+        ],
+        "top_score": 0.7967357039451599,
+        "latency_ms": 436,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:6cbecdbffc944934fd599235c9250a40c5bc0bc5dd30d6e16555c70961965419",
+          "sha256:f3d39eb4f7a26e3e8c8ec00a06e47fe5cedbb5281ce2e47b1b3346c7e20dbc66",
+          "sha256:39dad432e140664f3d9ce563ba7a426bb315d8581ffd4d39996495d37f99a58a"
+        ],
+        "top_score": 0.8061,
+        "latency_ms": 618,
+        "entities_count": 34,
+        "relations_count": 210,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 111,
+      "question": "Quy định về mức xử phạt hành chính đối với phương tiện giao thông không có bộ phận lọc khí thải là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:3f05a6c9ffbe7b3ffa92940bd8dc9f694e97246dab669526cc2b36dd047ae91e"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:3f05a6c9ffbe7b3ffa92940bd8dc9f694e97246dab669526cc2b36dd047ae91e",
+          "sha256:e3a5121f623d8dad2de0d97d814f4e5825fd7c147ae05944f414b03a130ec60e",
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:51cd10482b6311bf22ac6280fdf0c384918cd94a6bae4186cdaa5119f6d00cc2",
+          "sha256:9151493cada82fe25e6263f6ec0b794dc4d8d3f9c0578d7fda76b68e147a571b"
+        ],
+        "top_score": 0.7868431806564331,
+        "latency_ms": 369,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:3f05a6c9ffbe7b3ffa92940bd8dc9f694e97246dab669526cc2b36dd047ae91e",
+          "sha256:b6479d784c22ebd8eb301cfb98ddc3ed24372aad50d05034780c4f528608c1ca",
+          "sha256:e1a01371f3b78c211737ef820c96227644572e40208ed58fe8e4bdc7a3a9cd68",
+          "sha256:ac26304b5645309b535c2423a61613b802b34472cfdeb54c4dd6c4fa6fe17dfe"
+        ],
+        "top_score": 0.7461,
+        "latency_ms": 477,
+        "entities_count": 41,
+        "relations_count": 150,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 115,
+      "question": "Trách nhiệm xây dựng và tần suất cập nhật danh mục các cơ sở phải thực hiện kiểm kê khí nhà kính được quy định như thế nào?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+        "sha256:2000ec36cda319f3a68d8b56896da73a0504574e4f39682bdd94bf47213d8a52"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+          "sha256:2000ec36cda319f3a68d8b56896da73a0504574e4f39682bdd94bf47213d8a52",
+          "sha256:abc080ca9b7b2d6841808c90d9933d34886f4d802ba2cf506f00e07708b7b244",
+          "sha256:f140e7ff3ae3140cb528ff2b94380102443e2f48d113651211603dd5f5acf9d3",
+          "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5"
+        ],
+        "top_score": 0.8076032996177673,
+        "latency_ms": 382,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:0b6022308e924f82775f6d6e406f8f7700de957ce1c8e0391d3785e928006d58",
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f",
+          "sha256:2000ec36cda319f3a68d8b56896da73a0504574e4f39682bdd94bf47213d8a52",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895"
+        ],
+        "top_score": 0.6487,
+        "latency_ms": 583,
+        "entities_count": 31,
+        "relations_count": 145,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 117,
+      "question": "Mức phạt hành chính cụ thể đối với Ủy ban nhân dân cấp tỉnh nếu không cung cấp thông tin phục vụ kiểm kê khí nhà kính cấp quốc gia là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:39dad432e140664f3d9ce563ba7a426bb315d8581ffd4d39996495d37f99a58a",
+          "sha256:3255aef388443a05afb7e06ca868c0df0298bb206b77f8d78b8246a82acc49b2",
+          "sha256:e214de983428f6175b3a626db2e9dffdc0270b2d5ff92975dce3520a9b29ffb4"
+        ],
+        "top_score": 0.7989685535430908,
+        "latency_ms": 390,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:3492d2ad816d43950689a65cfffb0d9a7919c41327f92b434baced541fef7e0f"
+        ],
+        "top_score": 0.7099,
+        "latency_ms": 600,
+        "entities_count": 34,
+        "relations_count": 260,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 119,
+      "question": "Các nội dung chính của hoạt động bảo vệ tầng ô-dôn là gì và cơ quan nào chịu trách nhiệm chủ trì trình Thủ tướng Chính phủ ban hành Kế hoạch quốc gia quản lý các chất làm suy giảm tầng ô-dôn?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19",
+        "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:8040b2217c9805c243012add10e5f0883dc778eb7b927a766c2380b3739cde19",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:7b8eb6cdeb2e46b31bc9b9c229cea98c1f9164ff22cb1e80cb94b3780abe7fe8",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:d3be540f44cccf214ebec8196c2a67a4c30628d33c7dede625881819d5f2343a"
+        ],
+        "top_score": 0.8241378664970398,
+        "latency_ms": 359,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a",
+          "sha256:695164892c733f0991bdc98616415915d5c0f7a96421cfae1bd0194130cec93b",
+          "sha256:114138af173073c2d46b8125b30ba3d463aa3892df9a9de3cd080dcb3080346d"
+        ],
+        "top_score": 0.7264,
+        "latency_ms": 593,
+        "entities_count": 26,
+        "relations_count": 143,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 122,
+      "question": "Trách nhiệm và tần suất thực hiện báo cáo về ứng phó với biến đổi khí hậu của Bộ Tài nguyên và Môi trường so với các Bộ, cơ quan ngang Bộ và Ủy ban nhân dân cấp tỉnh khác nhau như thế nào?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:7b8eb6cdeb2e46b31bc9b9c229cea98c1f9164ff22cb1e80cb94b3780abe7fe8",
+          "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6",
+          "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5",
+          "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc"
+        ],
+        "top_score": 0.8389692902565002,
+        "latency_ms": 315,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:57717b61c0b8d7085bd1420d96138e94c6972d4cb41721ee1f4bf241e7e49163",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:7b8eb6cdeb2e46b31bc9b9c229cea98c1f9164ff22cb1e80cb94b3780abe7fe8",
+          "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc"
+        ],
+        "top_score": 0.7989,
+        "latency_ms": 670,
+        "entities_count": 41,
+        "relations_count": 405,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 126,
+      "question": "Định kỳ bao lâu thì các quy chuẩn kỹ thuật môi trường về chất thải và quản lý chất thải phải được rà soát, cập nhật và điều chỉnh?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:7bc4f6c02efdcd8853a69f063a26ebe6e55ab31865087d91eca23aa61fd550fa"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:7bc4f6c02efdcd8853a69f063a26ebe6e55ab31865087d91eca23aa61fd550fa",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:bca6709d2024d215c8382bbb948690020e33d7350e0f31f2558cdff610df9663",
+          "sha256:9ae6e9bc493e7a66e7d1276a6356c88b83c5bd43eceb725b976e98f186dc293e",
+          "sha256:281cef7a4c8c1254f27e8dd5051267bd6e9b91c9ae0158c4f6f1913ee45580b5"
+        ],
+        "top_score": 0.8448948264122009,
+        "latency_ms": 326,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b",
+          "sha256:7bc4f6c02efdcd8853a69f063a26ebe6e55ab31865087d91eca23aa61fd550fa",
+          "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306",
+          "sha256:281cef7a4c8c1254f27e8dd5051267bd6e9b91c9ae0158c4f6f1913ee45580b5"
+        ],
+        "top_score": 0.6494,
+        "latency_ms": 469,
+        "entities_count": 31,
+        "relations_count": 133,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 130,
+      "question": "Bộ Khoa học và Công nghệ có trách nhiệm gì đối với các quy chuẩn kỹ thuật môi trường và tiêu chuẩn quốc gia về môi trường?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:0e3860c7d97a986bd8378c24da21e94aad69b998acf6373865b94d53f0a3815a",
+        "sha256:8d863d567c6d9c3f959f3450c8d8132c786cfa6a34f78dfe8711b14343bdfb84"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:0e3860c7d97a986bd8378c24da21e94aad69b998acf6373865b94d53f0a3815a",
+          "sha256:8d863d567c6d9c3f959f3450c8d8132c786cfa6a34f78dfe8711b14343bdfb84",
+          "sha256:3a6939f139069807f902433ff29a4fe14d982466bc4e3af79982b36ad70ca36c",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:570aef1b59f5d1ccb65e222f8e51d47d04b8d51d0598df854c29d2a45f723306"
+        ],
+        "top_score": 0.8426083326339722,
+        "latency_ms": 338,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:1c31e85968c1346bdd64d55c792671955c2e560d44303b26c07b559809a40a0b",
+          "sha256:0e3860c7d97a986bd8378c24da21e94aad69b998acf6373865b94d53f0a3815a",
+          "sha256:8d863d567c6d9c3f959f3450c8d8132c786cfa6a34f78dfe8711b14343bdfb84",
+          "sha256:3a6939f139069807f902433ff29a4fe14d982466bc4e3af79982b36ad70ca36c"
+        ],
+        "top_score": 0.713,
+        "latency_ms": 633,
+        "entities_count": 26,
+        "relations_count": 116,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 141,
+      "question": "Mức xử phạt hành chính cụ thể là bao nhiêu tiền đối với các dự án đầu tư không thực hiện quan trắc bụi và khí thải công nghiệp định kỳ?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+        "sha256:ee55f220926ede03c3fe42cc3193fed3fbdcb699ffac5137159717176b79fde7"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+          "sha256:a133cf4a8ee1bc5a42f05f9ba84d1126552fd2fede98e31ac91c45e3903b1074",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:1dac2070a4648e4f11922065262e10107900cd57b8c7efe6dc33e1b403b8f886",
+          "sha256:ba911b113d6fa9f7a9d15801af318b78776389f682d88e80fbb5d985f93f36d5"
+        ],
+        "top_score": 0.7741565108299255,
+        "latency_ms": 425,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6450b67ed91abb46d196bb99d0d987a858084e9f5b2a4371a0b3ef762f5a703f",
+          "sha256:60ff31fba397db5b5a7763937dab8d70747c4dc5fcee6abb546ec7cbb515cc4d",
+          "sha256:771075480756d090398ab05fe811888ef942b914bf69760e5056a3c48d091f33",
+          "sha256:64c10d4a590506537f1911e35c4b722604aae3a289261970abefc2a5951c038f",
+          "sha256:2d6e85a8086a3ec6bcdbd6c5da9d7dd827ea9200079d889da33181a66d2caabf"
+        ],
+        "top_score": 0.5999,
+        "latency_ms": 495,
+        "entities_count": 33,
+        "relations_count": 97,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 148,
+      "question": "Báo cáo công tác bảo vệ môi trường có thể được gửi tới cơ quan có thẩm quyền dưới những hình thức nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:4f70eab9b06835abfb5c288f7d687cf4736f7b11dea198e6a01eb6722a87d5ad"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:4f70eab9b06835abfb5c288f7d687cf4736f7b11dea198e6a01eb6722a87d5ad",
+          "sha256:3255aef388443a05afb7e06ca868c0df0298bb206b77f8d78b8246a82acc49b2",
+          "sha256:3fe5189a1a43aa2c0d1cf0795b42a6749c789d4e23000bfbd7708e4c5218d39d",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc"
+        ],
+        "top_score": 0.838198721408844,
+        "latency_ms": 339,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a",
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf"
+        ],
+        "top_score": 0.8344,
+        "latency_ms": 667,
+        "entities_count": 27,
+        "relations_count": 188,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 156,
+      "question": "Khi xảy ra sự cố môi trường, thông tin phải được thông báo đến những cơ quan nào và các cơ quan đó có trách nhiệm gì trong việc xác minh?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:8226cf5afb4fef34a93ca1612adf8da2b7895439f1a68c6f99ce05de40f25236",
+        "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:8226cf5afb4fef34a93ca1612adf8da2b7895439f1a68c6f99ce05de40f25236",
+          "sha256:3255aef388443a05afb7e06ca868c0df0298bb206b77f8d78b8246a82acc49b2",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:2810674bc58ce0b97e626e0c2346155313bfb0125138f6564e76fc0a91e145b5",
+          "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf"
+        ],
+        "top_score": 0.8250466585159302,
+        "latency_ms": 567,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:57717b61c0b8d7085bd1420d96138e94c6972d4cb41721ee1f4bf241e7e49163",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:29d4abd11b23dc80e3cb1f76d0398076a17b1b7ae9c5b0acfa51b28c8739f1cc",
+          "sha256:8226cf5afb4fef34a93ca1612adf8da2b7895439f1a68c6f99ce05de40f25236"
+        ],
+        "top_score": 0.7692,
+        "latency_ms": 637,
+        "entities_count": 30,
+        "relations_count": 237,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 163,
+      "question": "Theo quy định, cơ quan nào có trách nhiệm tham mưu cho Ủy ban nhân dân cấp tỉnh thực hiện phục hồi môi trường và đối tượng gây ra sự cố phải thực hiện nghĩa vụ tài chính gì?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+        "sha256:70a9a07e3ba36e51529287623f7960aa328f6582978cb75324ab7eb2f3c30c7c"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0"
+        ],
+        "top_score": 0.8791812658309937,
+        "latency_ms": 354,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:4c2b437122649d28ea6d5aa7b3cfafff69f1b326ce7ca1601f67df650a14542b",
+          "sha256:7b8eb6cdeb2e46b31bc9b9c229cea98c1f9164ff22cb1e80cb94b3780abe7fe8",
+          "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6"
+        ],
+        "top_score": 0.7801,
+        "latency_ms": 599,
+        "entities_count": 36,
+        "relations_count": 263,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 164,
+      "question": "Khi có từ 02 tổ chức, cá nhân trở lên gây thiệt hại về môi trường, trách nhiệm bồi thường và chi trả chi phí được xác định dựa trên những yếu tố nào, và ai sẽ quyết định nếu không xác định được tỷ lệ trách nhiệm?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:7db9370f6edb31f5b282a1c8f258b6b30ae9c7f164d8176b5cbff39795f1ff68",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8"
+        ],
+        "top_score": 0.8394460678100586,
+        "latency_ms": 335,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8",
+          "sha256:7db9370f6edb31f5b282a1c8f258b6b30ae9c7f164d8176b5cbff39795f1ff68"
+        ],
+        "top_score": 0.6074,
+        "latency_ms": 438,
+        "entities_count": 25,
+        "relations_count": 133,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 165,
+      "question": "Quy trình và hồ sơ cụ thể để cá nhân thực hiện thủ tục thanh toán bồi hoàn nhân công khi được huy động ứng phó sự cố môi trường gồm những giấy tờ gì?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:b0bd079c5d4f01d0e6beb95fdf425f1805d885c57fc97595be36583cebcfe6d0"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:b0bd079c5d4f01d0e6beb95fdf425f1805d885c57fc97595be36583cebcfe6d0",
+          "sha256:4a27a40401d4c5cfbcea351ef5318d3b721a30619bade0c48e78a06fd97ba43d",
+          "sha256:53b09559c6e351efe61473df144880be34834392e08652f56f3f35613dc7ca3f"
+        ],
+        "top_score": 0.7902912497520447,
+        "latency_ms": 376,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:b0bd079c5d4f01d0e6beb95fdf425f1805d885c57fc97595be36583cebcfe6d0",
+          "sha256:4a27a40401d4c5cfbcea351ef5318d3b721a30619bade0c48e78a06fd97ba43d",
+          "sha256:53b09559c6e351efe61473df144880be34834392e08652f56f3f35613dc7ca3f"
+        ],
+        "top_score": 0.5588,
+        "latency_ms": 503,
+        "entities_count": 21,
+        "relations_count": 106,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 166,
+      "question": "Trong trường hợp có nhiều bên gây thiệt hại về môi trường nhưng không thể xác định được tỷ lệ trách nhiệm giữa các bên, cơ quan nào có thẩm quyền quyết định việc bồi thường?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665"
+        ],
+        "top_score": 0.8687831163406372,
+        "latency_ms": 479,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:cf2760e81a78e2d81d42c7d42ca905c91a0e9a1c2923055961d456921aa09e21",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:b55e3db88e6282f765a13342171ea2046d47f90aa4afa22eb4a4ea3f65753b2e",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8"
+        ],
+        "top_score": 0.7857,
+        "latency_ms": 744,
+        "entities_count": 34,
+        "relations_count": 141,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 169,
+      "question": "Thời hạn cụ thể để Bộ Tài nguyên và Môi trường hoàn thành việc thẩm định dữ liệu xác định thiệt hại môi trường đối với địa bàn từ 02 đơn vị hành chính cấp tỉnh trở lên là bao nhiêu ngày?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8",
+          "sha256:073286629eaea0adb8856df55c0265086ef360811ee06d82d77c0943c96ccb16",
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:f2166e776364c427f88592bfd0d605d228203320cb5dd982412e4795244e6787",
+          "sha256:069b6bfb4f521d4c77ec5300d73f93056dfd0f23fcd1459f173a5888ef55364f"
+        ],
+        "top_score": 0.8284764885902405,
+        "latency_ms": 457,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:57717b61c0b8d7085bd1420d96138e94c6972d4cb41721ee1f4bf241e7e49163",
+          "sha256:f1582c765a2ca0e98a6a119dd00dbac1c2eb7943db6637638b3478f6d80b7f59",
+          "sha256:aa737f19881cd6e97cadd5504a26ee5df852b4c9f93a93a65703aefce4267ae8",
+          "sha256:fe4175f469f1b7887e337def77890dde71d726a579141e9dd877315e9510b188",
+          "sha256:cd2ac899d6b3910af474baf67d44e1190ca9a3651cb28673c67977a5160f35b8"
+        ],
+        "top_score": 0.724,
+        "latency_ms": 575,
+        "entities_count": 26,
+        "relations_count": 231,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "row_id": 175,
+      "question": "Thời điểm cụ thể bắt đầu triển khai vận hành thị trường các-bon trong nước được quy định là ngày nào?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+        ],
+        "top_score": 0.6779199838638306,
+        "latency_ms": 344,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+        ],
+        "top_score": 0.5945,
+        "latency_ms": 316,
+        "entities_count": 7,
+        "relations_count": 23,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 183,
+      "question": "Hạn mức huy động vốn tối đa từ việc phát hành trái phiếu xanh của một doanh nghiệp được quy định cụ thể là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:907dc20cf4073f4867f476c0eeefdddc11248774094ed8fe9b2bf886c8495c5a"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:907dc20cf4073f4867f476c0eeefdddc11248774094ed8fe9b2bf886c8495c5a"
+        ],
+        "top_score": 0.7544561624526978,
+        "latency_ms": 368,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:907dc20cf4073f4867f476c0eeefdddc11248774094ed8fe9b2bf886c8495c5a"
+        ],
+        "top_score": 0.5718,
+        "latency_ms": 348,
+        "entities_count": 5,
+        "relations_count": 22,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "row_id": 187,
+      "question": "Văn bản quy định mức phạt tiền cụ thể là bao nhiêu đối với hành vi vi phạm các điều ước quốc tế về môi trường?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:9a1fc6d942fb468eeec728c84b689e4dd356375e1b8d85b3fa790479e8aeaa35"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:a1da2a3cd130dc1b186fc2d18d856b2ba7f3f607eba593acaf3d00db236b7376",
+          "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977",
+          "sha256:8f97f57a700cdcbf7eafdf2ede2edff258f8c3642a1865c88f5ab4dce651383c",
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520",
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b"
+        ],
+        "top_score": 0.7740222811698914,
+        "latency_ms": 419,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:092958c327346456abd18b373d56370bb0f4c7790ec739294a5d476e1de0fe59",
+          "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977",
+          "sha256:319a51523dd09109a182b209d8acc6e95030ce5c361bb83dc76db7b786e56520"
+        ],
+        "top_score": 0.7642,
+        "latency_ms": 482,
+        "entities_count": 43,
+        "relations_count": 77,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 188,
+      "question": "Trách nhiệm của tổ chức chính trị - xã hội trong việc bảo vệ môi trường được quy định như thế nào?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:bdc893d8278cdf7c85b88e820f5ff212dacdf6ef21f09fc3379b086a2b50fc16"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:bdc893d8278cdf7c85b88e820f5ff212dacdf6ef21f09fc3379b086a2b50fc16",
+          "sha256:e84e1a25f8575c8c77a35d0ddcb9f68efcdd8b16693e3c14f66b8e202042acec",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:eb144cdd7eac20fd7593f467e6ff1aa06f09f1eb32bef9afbf74718596778c67",
+          "sha256:1de678c28ff9a38b215c39fbe3408aa48c74f6b8cc21faa181851d7ffbe9d4fc"
+        ],
+        "top_score": 0.862561047077179,
+        "latency_ms": 372,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a",
+          "sha256:bdc893d8278cdf7c85b88e820f5ff212dacdf6ef21f09fc3379b086a2b50fc16",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:e460cf4483535fafd9e51d3bb0cde1d175c68ffb3e6a95ac5ad4fce27d86a413"
+        ],
+        "top_score": 0.7876,
+        "latency_ms": 485,
+        "entities_count": 28,
+        "relations_count": 96,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 189,
+      "question": "Đại diện cộng đồng dân cư có quyền yêu cầu thông tin từ những bên nào và chủ dự án có nghĩa vụ gì đối với các yêu cầu này?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:c86d6181caf017bbac5ba68d0efab784e6fe3d9fcb4e52f27675c0c4544aac70",
+        "sha256:f064b31bc5d15d57dd66d7d66ef7a4a4408cce91ff16a0ab00a3b3eb4312f193",
+        "sha256:b9a45e2701a992c7ab4c7467063848311ef3cdcd66e20ef9f82f805f4614840f"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:c86d6181caf017bbac5ba68d0efab784e6fe3d9fcb4e52f27675c0c4544aac70",
+          "sha256:f064b31bc5d15d57dd66d7d66ef7a4a4408cce91ff16a0ab00a3b3eb4312f193",
+          "sha256:b9a45e2701a992c7ab4c7467063848311ef3cdcd66e20ef9f82f805f4614840f",
+          "sha256:3255aef388443a05afb7e06ca868c0df0298bb206b77f8d78b8246a82acc49b2",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6"
+        ],
+        "top_score": 0.7974128723144531,
+        "latency_ms": 400,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:930194db047ea1e7e19a88d56b510bd9ba5f08d663fec2d6c91141b2473a9183",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:c86d6181caf017bbac5ba68d0efab784e6fe3d9fcb4e52f27675c0c4544aac70",
+          "sha256:f064b31bc5d15d57dd66d7d66ef7a4a4408cce91ff16a0ab00a3b3eb4312f193",
+          "sha256:b9a45e2701a992c7ab4c7467063848311ef3cdcd66e20ef9f82f805f4614840f"
+        ],
+        "top_score": 0.6446,
+        "latency_ms": 648,
+        "entities_count": 23,
+        "relations_count": 149,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 191,
+      "question": "Quy định về mức tiền xử phạt cụ thể đối với hộ gia đình vi phạm quy định bảo vệ môi trường được nêu như thế nào?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:3303f0b7d22c5fb20d031385af62c64e73976fb1570de8b8df119a67986d2c28"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7",
+          "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977",
+          "sha256:a1a5c45cf9974c76b8fb0e0372c430598a42420dd0ff13d2e3fbe576d0a5e303",
+          "sha256:ac26304b5645309b535c2423a61613b802b34472cfdeb54c4dd6c4fa6fe17dfe",
+          "sha256:7db9370f6edb31f5b282a1c8f258b6b30ae9c7f164d8176b5cbff39795f1ff68"
+        ],
+        "top_score": 0.8239120244979858,
+        "latency_ms": 496,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7",
+          "sha256:df7a87a5eaa66dc112f984ba7ab4ce1ff4cef2d55c4bf7cafe82c083bfac39f6",
+          "sha256:f3d39eb4f7a26e3e8c8ec00a06e47fe5cedbb5281ce2e47b1b3346c7e20dbc66"
+        ],
+        "top_score": 0.8268,
+        "latency_ms": 490,
+        "entities_count": 45,
+        "relations_count": 141,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 198,
+      "question": "Bộ Quốc phòng có trách nhiệm gì trong việc ứng phó sự cố môi trường?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:86332a34cc5cc1e020c5ac286d6fbe8798d8cb15ce36efde3f0c4a4775513177"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:86332a34cc5cc1e020c5ac286d6fbe8798d8cb15ce36efde3f0c4a4775513177",
+          "sha256:29449fb09b54d9920d15cefa58a4132c804cd7980136a5726e08a066a8b8c2b4",
+          "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006"
+        ],
+        "top_score": 0.8535849452018738,
+        "latency_ms": 367,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:86332a34cc5cc1e020c5ac286d6fbe8798d8cb15ce36efde3f0c4a4775513177",
+          "sha256:7f23adffa1655a7c935a5f5857c57604639ad056f20f5c9bdf44bf779e0deddf",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895"
+        ],
+        "top_score": 0.8455,
+        "latency_ms": 548,
+        "entities_count": 43,
+        "relations_count": 184,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "row_id": 200,
+      "question": "Cơ quan nào có trách nhiệm thực hiện các nhiệm vụ bảo vệ môi trường khác do Ủy ban nhân dân cấp huyện giao?",
+      "question_type": "multi-hop",
+      "gold_evidence_ids": [
+        "sha256:747ef5f5d9df33289a62246e5ff2b87b9e082551835fd64093053c278685159b",
+        "sha256:a0e4f4797201adddc4eeb30aa5d67534f0921cece54481bfc52a20d5e804a721"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:a0e4f4797201adddc4eeb30aa5d67534f0921cece54481bfc52a20d5e804a721",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006",
+          "sha256:1de678c28ff9a38b215c39fbe3408aa48c74f6b8cc21faa181851d7ffbe9d4fc",
+          "sha256:c91dba5b3757bcf60474ee7e93941746bf74f10204f0f8bff6f08e24ad580a29"
+        ],
+        "top_score": 0.8712784051895142,
+        "latency_ms": 350,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:a0e4f4797201adddc4eeb30aa5d67534f0921cece54481bfc52a20d5e804a721",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006",
+          "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6"
+        ],
+        "top_score": 0.8449,
+        "latency_ms": 683,
+        "entities_count": 28,
+        "relations_count": 267,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 201,
+      "question": "Mức tiền phạt cụ thể mà Ủy ban nhân dân cấp xã được phép áp dụng khi xử lý vi phạm pháp luật về bảo vệ môi trường là bao nhiêu?",
+      "question_type": "unanswerable",
+      "gold_evidence_ids": [
+        "sha256:df7a87a5eaa66dc112f984ba7ab4ce1ff4cef2d55c4bf7cafe82c083bfac39f6"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:4208620a4899584d6b3d90eeade06b1d3763ae58a8cda54da8adca9fdde149f0",
+          "sha256:d2aa1a59ddd813bfb11abd02135e8f13054c3b30342e7b3ba13e0e0047460977",
+          "sha256:d41f3edddd32b5cc2adf738a9581468c6357ddad50558e942c556d788ffb96d7",
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665"
+        ],
+        "top_score": 0.8276940584182739,
+        "latency_ms": 387,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f80f233b3c306481e27eb8c85583113b90697773de9fa3fe084fa16b5b8df05b",
+          "sha256:f56958b7d750e69d31fb71c6c3ecebb259aedba238560fe49d8246ed0a8b3998",
+          "sha256:1af62a3bb62a9bf449e2bc980339d0261b14cb066e7c9278386b61eefba75fc0",
+          "sha256:65d92f90aebb63f7489a8384d39e2d54f9f4e5e67fc7d09990b2c839c6a384d8",
+          "sha256:092958c327346456abd18b373d56370bb0f4c7790ec739294a5d476e1de0fe59"
+        ],
+        "top_score": 0.8175,
+        "latency_ms": 531,
+        "entities_count": 40,
+        "relations_count": 100,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "all_required_at_5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "row_id": 202,
+      "question": "Cơ quan nào có thẩm quyền quy định trách nhiệm bảo vệ môi trường của chính quyền địa phương tại đơn vị hành chính - kinh tế đặc biệt?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:a1855828d6e74275cbbe7b2a35759646e70d022bf327e1f433ac4591055f380b"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:a1855828d6e74275cbbe7b2a35759646e70d022bf327e1f433ac4591055f380b",
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:ad693e768808dbc6dbac38599065450c8ceb58d4287e8846e0ae7e8afb867665",
+          "sha256:1de678c28ff9a38b215c39fbe3408aa48c74f6b8cc21faa181851d7ffbe9d4fc",
+          "sha256:d9ad5266c1abdb4e696d2c9f96f7fcbea50af5ba763a14225800971447c42006"
+        ],
+        "top_score": 0.8712064027786255,
+        "latency_ms": 386,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:f97a5e99fd3697578208594e81ad5667ff5c1735f53eb825100e00f3bd764895",
+          "sha256:a1855828d6e74275cbbe7b2a35759646e70d022bf327e1f433ac4591055f380b",
+          "sha256:76f6ee256e264b1b6dd6278273fb1f8e418a6c872af6c02867935e48f7e6f62a",
+          "sha256:5a6793f349b0c0bad21f0d7b762d88dc06b28d52acd27d19a256724007fdf34a",
+          "sha256:7d3f6683be6da992ad571252a3c80aa0b00c135b443a019bdb68d9ca2d0b91f6"
+        ],
+        "top_score": 0.8229,
+        "latency_ms": 604,
+        "entities_count": 35,
+        "relations_count": 221,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "row_id": 204,
+      "question": "Cơ quan nào có thẩm quyền quy định phí thẩm định báo cáo đánh giá tác động môi trường đối với hoạt động thẩm định do cơ quan trung ương thực hiện?",
+      "question_type": "factoid",
+      "gold_evidence_ids": [
+        "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d"
+      ],
+      "vector": {
+        "retrieved_evidence_ids": [
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:f65794afeed762dca1001af52552d54acacdfbc1e6b953cbee644b8c8c19ef0c",
+          "sha256:4dbfeca0989177daa10493610d1e93f506b5fc612a2f40fe5805a44e189076c6"
+        ],
+        "top_score": 0.8389810919761658,
+        "latency_ms": 362,
+        "metrics": {
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "vector_cypher": {
+        "retrieved_evidence_ids": [
+          "sha256:6f25223f1275889f20ce157a2c083cdf512f9e3973649be0391d8b8389754fdb",
+          "sha256:04a2ba371a05a24634f4f118c23c2edbbec4c6993f30758c901845053b69f58d",
+          "sha256:569a9cda1c1bf02a50feb6d0f0faea9084ed0d6655ac89330cf9a732a78666db",
+          "sha256:249a06c69aad2f5268e5e8b18b262c42238949f112e443686cfc5d822c90b1bf",
+          "sha256:4c1009fabd545337f0337ea399dac0b90d447191fa8b2b2cb6c400d9dd00a494"
+        ],
+        "top_score": 0.8318,
+        "latency_ms": 594,
+        "entities_count": 21,
+        "relations_count": 140,
+        "metrics": {
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "all_required_at_5": 1.0,
+          "mrr": 0.5
+        }
+      }
+    }
+  ]
+}
