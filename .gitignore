@@ -34,3 +34,11 @@ node_modules/
 *.tsbuildinfo
 
 tmp/
+
+# Cloudflare Python Worker local artifacts
+ai-agent-worker/.venv/
+ai-agent-worker/.venv-workers/
+ai-agent-worker/python_modules/
+ai-agent-worker/.wrangler/
+ai-agent-worker/*.log
+ai-agent-worker/pylock.toml

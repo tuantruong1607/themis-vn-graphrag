@@ -1,0 +1,8 @@
+{
+  "name": "ai-agent-demo",
+  "main": "src/main.py",
+  "compatibility_date": "2026-08-26",
+  "compatibility_flags": [
+    "python_workers"
+  ]
+}
