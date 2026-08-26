@@ -22,6 +22,9 @@ Legal QA is not only about generating a fluent answer. A useful answer must be t
 
 ## Demo
 
+- **Live Demo**: [Themis N/A VietLegal GraphRAG](https://generous-mindfulness-production-afc3.up.railway.app/)
+- **API Documentation**: [Swagger UI](https://themis-vn-graphrag-production.up.railway.app/docs)
+
 Start the stack locally and open [http://localhost:3005](http://localhost:3005). The demo flow is intentionally short:
 
 1. Ask a Vietnamese legal question.
@@ -167,7 +170,8 @@ MIT. See [LICENSE](LICENSE).
 
 ## Author / portfolio
 
-Public repository and local demo links:
+- Public repository and live demo links:
 
 - GitHub: [tuantruong1607/themis-vn-graphrag](https://github.com/tuantruong1607/themis-vn-graphrag)
+- Live Demo: [Themis N/A VietLegal GraphRAG](https://generous-mindfulness-production-afc3.up.railway.app/)
 - CV: `Themis VietLegal GraphRAG` — [GitHub](https://github.com/tuantruong1607/themis-vn-graphrag)
