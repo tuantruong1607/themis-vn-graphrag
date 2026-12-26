@@ -42,3 +42,10 @@ ai-agent-worker/python_modules/
 ai-agent-worker/.wrangler/
 ai-agent-worker/*.log
 ai-agent-worker/pylock.toml
+
+# Benchmark resume state and smoke-test output
+evaluation/reports/*_checkpoint.json
+evaluation/reports/benchmark_smoke.*
+
+# Agent scratch workspace
+.superpowers/
