@@ -53,21 +53,28 @@ class SemanticMemory:
                     citations_json TEXT NOT NULL,
                     retrieval_json TEXT NOT NULL,
                     hit_count INTEGER DEFAULT 1,
-                    created_at REAL NOT NULL
+                    created_at REAL NOT NULL,
+                    cache_key TEXT
                 )
                 """
             )
+            # Rows written before cache_key existed keep NULL and are never served.
+            columns = {row["name"] for row in conn.execute("PRAGMA table_info(semantic_qa_cache)")}
+            if "cache_key" not in columns:
+                conn.execute("ALTER TABLE semantic_qa_cache ADD COLUMN cache_key TEXT")
             conn.commit()
 
-    def lookup(self, normalized_question: str) -> QueryResponse | None:
-        """Find a cached verified legal answer with cosine similarity >= 0.96."""
+    def lookup(self, normalized_question: str, cache_key: str) -> QueryResponse | None:
+        """Find an answer cached under the same key with cosine similarity >= 0.96."""
         query_vec = np.array(self.embedder.embed_query(normalized_question), dtype=np.float32)
         norm_q = np.linalg.norm(query_vec)
         if norm_q == 0:
             return None
 
         with self._get_conn() as conn:
-            rows = conn.execute("SELECT * FROM semantic_qa_cache").fetchall()
+            rows = conn.execute(
+                "SELECT * FROM semantic_qa_cache WHERE cache_key = ?", (cache_key,)
+            ).fetchall()
             if not rows:
                 return None
 
@@ -118,6 +125,7 @@ class SemanticMemory:
         answer: str,
         citations: list[CitationItem] | list[dict[str, Any]],
         retrieval: dict[str, Any],
+        cache_key: str,
     ) -> None:
         """Store a verified QA pair into semantic memory cache."""
         try:
@@ -128,8 +136,8 @@ class SemanticMemory:
             with self._get_conn() as conn:
                 conn.execute(
                     """
-                    INSERT INTO semantic_qa_cache (normalized_question, embedding_json, answer, citations_json, retrieval_json, created_at)
-                    VALUES (?, ?, ?, ?, ?, ?)
+                    INSERT INTO semantic_qa_cache (normalized_question, embedding_json, answer, citations_json, retrieval_json, created_at, cache_key)
+                    VALUES (?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         normalized_question,
@@ -138,6 +146,7 @@ class SemanticMemory:
                         json.dumps(cit_list, ensure_ascii=False),
                         json.dumps(retrieval, ensure_ascii=False),
                         now,
+                        cache_key,
                     ),
                 )
                 conn.commit()

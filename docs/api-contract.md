@@ -15,7 +15,7 @@ The Chainlit interface is the initial public surface. This document defines a st
 | Field | Type | Rules |
 |---|---|---|
 | `question` | string | Required; trimmed UTF-8 text of 1–2,000 characters. |
-| `retrieval_mode` | string | Optional; `vector`, `vector_cypher`, or `adaptive` when enabled. Default is server policy. |
+| `retrieval_mode` | string | Optional; `vector`, `vector_cypher`, or `adaptive`. Default is `vector`. `adaptive` currently uses `vector`, because graph expansion scores lower on the golden set. |
 | `top_k` | integer | Optional; inclusive range 1–10; default 5. |
 
 ## Successful answer or abstention

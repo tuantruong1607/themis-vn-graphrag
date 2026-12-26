@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+import sqlite3
 import tempfile
 from pathlib import Path
 import pytest
@@ -133,13 +135,39 @@ def test_semantic_memory():
         retrieval = {"method": "vector_cypher", "graph_hops": 1}
 
         # Store verified QA
-        mem.store_verified_qa(q, ans, citations, retrieval)
+        mem.store_verified_qa(q, ans, citations, retrieval, cache_key="2:vector")
 
         # Lookup
-        hit = mem.lookup(q)
+        assert mem.lookup(q, "2:vector_cypher") is None
+        hit = mem.lookup(q, "2:vector")
         assert hit is not None
         assert hit.answer == ans
         assert hit.retrieval["cached"] is True
+
+
+def test_legacy_cache_rows_are_ignored(tmp_path):
+    class DummyEmbedder:
+        def embed_query(self, text: str) -> list[float]:
+            return [1.0, 2.0]
+
+    db_path = tmp_path / "cache.db"
+    with sqlite3.connect(db_path) as conn:
+        conn.execute(
+            "CREATE TABLE semantic_qa_cache (id INTEGER PRIMARY KEY AUTOINCREMENT, "
+            "normalized_question TEXT NOT NULL, embedding_json TEXT NOT NULL, answer TEXT NOT NULL, "
+            "citations_json TEXT NOT NULL, retrieval_json TEXT NOT NULL, "
+            "hit_count INTEGER DEFAULT 1, created_at REAL NOT NULL)"
+        )
+        conn.execute(
+            "INSERT INTO semantic_qa_cache (normalized_question, embedding_json, answer, "
+            "citations_json, retrieval_json, created_at) VALUES ('q', ?, 'cũ', '[]', '{}', 0)",
+            (json.dumps([1.0, 2.0]),),
+        )
+
+    mem = SemanticMemory(db_path=db_path, embedding_client=DummyEmbedder())
+
+    assert mem.lookup("q", "2:vector") is None
+    assert mem.get_cache_stats()["total_cached_pairs"] == 1
 
 
 def test_memory_manager_integration():
@@ -168,6 +196,7 @@ def test_memory_manager_integration():
             citations=[CitationItem(evidence_id="sha256:abc", score=0.95)],
             retrieval={"method": "vector_cypher", "graph_hops": 1},
             case_facts={"project_group": "Nhóm I", "industry": "sản xuất giấy"},
+            cache_key="2:vector_cypher",
             abstained=False,
         )
 
@@ -202,10 +231,11 @@ def test_memory_manager_caches_verified_answer_without_session():
             answer=answer,
             citations=[CitationItem(evidence_id="sha256:abc", score=0.95)],
             retrieval={"method": "vector"},
+            cache_key="2:vector",
             abstained=False,
         )
 
-        hit = manager.semantic.lookup(question)
+        hit = manager.semantic.lookup(question, "2:vector")
         assert hit is not None
         assert hit.answer == answer
         assert hit.retrieval["cached"] is True

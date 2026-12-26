@@ -30,7 +30,7 @@ const STAGES = [
 
 export default function LandingPage() {
   const [question, setQuestion] = useState("");
-  const [retrievalMode, setRetrievalMode] = useState("vector_cypher");
+  const [retrievalMode, setRetrievalMode] = useState("vector");
   const [loading, setLoading] = useState(false);
   const [loadingStage, setLoadingStage] = useState(0);
   const [response, setResponse] = useState<QueryResponse | null>(null);
@@ -198,7 +198,7 @@ export default function LandingPage() {
                           : "text-[#60727a] hover:text-[#25404d]"
                       }`}
                     >
-                      Graph + Vector
+                      GraphRAG (thử nghiệm)
                     </button>
                     <button
                       onClick={() => setRetrievalMode("vector")}

@@ -26,7 +26,8 @@ def retrieve_node(
 
     if retriever is None:
         settings = get_settings()
-        if mode == "vector":
+        # Graph expansion lowers Hit@k on the golden set, so "adaptive" stays on vector.
+        if mode in ("vector", "adaptive"):
             retriever_instance = VectorRetriever(settings=settings)
         else:
             retriever_instance = VectorCypherRetriever(settings=settings)

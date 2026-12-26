@@ -47,6 +47,7 @@ class MemoryManager:
         answer: str,
         citations: list[Any],
         retrieval: dict[str, Any],
+        cache_key: str,
         case_facts: dict[str, Any] | None = None,
         abstained: bool = False,
     ) -> None:
@@ -84,6 +85,7 @@ class MemoryManager:
                 answer=answer,
                 citations=citations,
                 retrieval=retrieval,
+                cache_key=cache_key,
             )
 
 
