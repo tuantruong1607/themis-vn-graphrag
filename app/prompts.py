@@ -57,6 +57,11 @@ QUY TẮC CHẤM ĐIỂM TỪNG MÃ EVIDENCE_ID:
 2. Chấm "keep": false (score < 0.50) KHI:
    - Đoạn trích nói về một chủ đề hoàn toàn khác, không đóng góp thông tin hữu ích nào cho câu hỏi.
 
+QUY TẮC CHẤM "is_sufficient" CHO TOÀN BỘ DANH SÁCH:
+- true: các đoạn được giữ, gộp lại, trả lời trực tiếp được MỌI vế của câu hỏi.
+- false: thiếu ít nhất một vế, hoặc câu hỏi cần con số, thời hạn, thẩm quyền, thủ tục mà các đoạn chỉ nhắc chủ đề nhưng không nêu.
+- Cùng chủ đề KHÔNG có nghĩa là đủ căn cứ.
+
 ĐỊNH DẠNG JSON ĐẦU RA BẮT BUỘC:
 {
   "evaluations": [

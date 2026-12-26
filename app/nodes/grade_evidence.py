@@ -10,6 +10,7 @@ from app.core.llm import LLMClient
 from app.prompts import DOC_GRADER_SYSTEM_PROMPT
 from app.schemas import EvidenceItem
 from app.state import GraphState
+from app.utils.parsing import parse_bool
 
 logger = logging.getLogger("app.nodes.grade_evidence")
 
@@ -63,6 +64,7 @@ def grade_evidence_node(
 
     llm = llm_client or LLMClient()
     graded_items: list[EvidenceItem] = []
+    is_sufficient: bool | None = None
 
     # Format all candidates into a structured list for itemized evaluation
     doc_blocks: list[str] = []
@@ -83,14 +85,14 @@ def grade_evidence_node(
     try:
         res = llm.extract_structured(prompt=prompt, system_prompt=DOC_GRADER_SYSTEM_PROMPT)
         evaluations: list[dict[str, Any]] = res.get("evaluations", [])
-        is_sufficient: bool = bool(res.get("is_sufficient", True))
+        is_sufficient = parse_bool(res.get("is_sufficient"))
 
         eval_map = {e.get("evidence_id", ""): e for e in evaluations if isinstance(e, dict)}
 
         for item in retrieved:
             eval_data = eval_map.get(item.evidence_id)
             if eval_data:
-                should_keep = bool(eval_data.get("keep", False))
+                should_keep = parse_bool(eval_data.get("keep")) is True
                 llm_score = float(eval_data.get("score", item.score))
                 if should_keep and llm_score >= 0.50:
                     item.score = round(max(item.score, llm_score), 3)
@@ -102,7 +104,8 @@ def grade_evidence_node(
                 if item.score >= 0.76:
                     graded_items.append(item)
 
-        should_abstain = len(graded_items) == 0
+        # Relevant evidence is not enough: it must also answer the question.
+        should_abstain = not graded_items or is_sufficient is False
 
     except Exception as exc:
         logger.warning("Error in Two-Tier Granular-Holistic Grader: %s. Using heuristic fallback.", exc)
@@ -112,6 +115,7 @@ def grade_evidence_node(
     trace = state.get("trace", {})
     trace["graded_count"] = len(graded_items)
     trace["filtered_count"] = len(retrieved) - len(graded_items)
+    trace["is_sufficient"] = is_sufficient
     trace["missing_target_parameter"] = missing_target_parameter
 
     logger.info(
