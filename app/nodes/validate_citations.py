@@ -10,6 +10,7 @@ from app.core.llm import LLMClient
 from app.prompts import HALLUCINATION_GRADER_SYSTEM_PROMPT
 from app.schemas import CitationItem
 from app.state import GraphState
+from app.utils.parsing import parse_bool
 
 logger = logging.getLogger("app.nodes.validate_citations")
 
@@ -35,9 +36,17 @@ def validate_citations_node(
 
     # 1. Extract cited evidence IDs
     valid_ids_set = {item.evidence_id for item in graded_items}
-    cited_ids = list(set(CITATION_PATTERN.findall(answer)))
+    cited_ids = list(dict.fromkeys(CITATION_PATTERN.findall(answer)))
 
     logger.info("Validate node: answer cited %d IDs (valid set size: %d)", len(cited_ids), len(valid_ids_set))
+
+    if not cited_ids:
+        logger.warning("Validate node: answer cites no evidence -> triggering abstain")
+        return {
+            "citations": [],
+            "grounded": False,
+            "should_abstain": True,
+        }
 
     # 2. Check citation validity against retrieved set
     invalid_ids = [cid for cid in cited_ids if cid not in valid_ids_set]
@@ -76,10 +85,6 @@ def validate_citations_node(
                     "should_abstain": True,
                 }
 
-    # If no citation tag was produced, auto-assign top graded evidence ID if relevant
-    if not cited_ids and graded_items:
-        cited_ids = [graded_items[0].evidence_id]
-
     citations = [
         CitationItem(
             evidence_id=cid,
@@ -91,13 +96,13 @@ def validate_citations_node(
 
     # 4. Hallucination check via LLM
     llm = llm_client or LLMClient()
-    docs_summary = "\n".join([f"- {it.content}" for it in graded_items[:3]])
+    docs_summary = "\n".join([f"- {it.content}" for it in graded_items])
     prompt = f"Tài liệu:\n{docs_summary}\n\nCâu trả lời:\n{answer}\n\nĐánh giá JSON:"
     res = llm.extract_structured(prompt=prompt, system_prompt=HALLUCINATION_GRADER_SYSTEM_PROMPT)
 
-    is_grounded = str(res.get("grounded", "có")).strip().lower() == "có"
-    if not is_grounded:
-        logger.warning("Validate node: Hallucination detected by grader -> triggering abstain")
+    # Only an explicit confirmation passes: an unreadable verdict is not a check.
+    if parse_bool(res.get("grounded")) is not True:
+        logger.warning("Validate node: groundedness not confirmed by grader -> triggering abstain")
         return {
             "citations": [],
             "grounded": False,
