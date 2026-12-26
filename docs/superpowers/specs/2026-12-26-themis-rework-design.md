@@ -54,6 +54,12 @@ crawl → hiệu lực → chunk → embed          nạp gói → Neo4j (vector
 - Phạm vi môi trường, lõi dự kiến: 72/2020/QH14, 08/2022/NĐ-CP, 05/2025/NĐ-CP, 45/2022/NĐ-CP, 02/2022/TT-BTNMT, 07/2025/TT-BTNMT. Cần đối chiếu danh sách này với nguồn chính thức.
 - Tài liệu và code của Themis chỉ mô tả định dạng gói, không mô tả bên trong kho nguồn.
 
+### Embedding
+- Dùng **BGE-M3 tự chạy**, không gọi API embedding trả phí.
+- Embed hàng loạt cho corpus chạy trên **GPU Kaggle**, trả về parquet dense + sparse. Câu hỏi được embed tại backend bằng cùng model.
+- Trước khi nạp, so một mẫu Kaggle với bản chạy local: cosine nhỏ nhất ≥ 0,999. Gói dữ liệu ghi tên model; lệch với model đang chạy thì từ chối nạp.
+- Áp dụng từ đợt 2 cùng corpus mới. Đợt 1 giữ embedding hiện có vì corpus cũ sẽ bị thay.
+
 ### Đồ thị
 - Giữ Neo4j, thay nội dung: bỏ thực thể do LLM trích, dùng `Document → Article → Clause`, quan hệ `SUA_DOI/THAY_THE/BAI_BO/...` giữa văn bản và `REFERS_TO` giữa các Điều, trích bằng luật từ cụm "theo quy định tại Điều N".
 
