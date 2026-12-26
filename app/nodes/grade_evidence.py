@@ -11,6 +11,7 @@ from app.prompts import DOC_GRADER_SYSTEM_PROMPT
 from app.schemas import EvidenceItem
 from app.state import GraphState
 from app.utils.parsing import parse_bool
+from app.utils.trace import record_node_error
 
 logger = logging.getLogger("app.nodes.grade_evidence")
 
@@ -30,6 +31,14 @@ def scan_for_numeric_entities(evidence_texts: list[str], param_type: str | None)
     if param_type == "duration_days":
         return bool(DURATION_REGEX.search(combined))
     return False
+
+
+def _score_or(value: Any, default: float) -> float:
+    """Return an LLM score as a float, or the default when it is not a number."""
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return default
 
 
 def grade_evidence_node(
@@ -64,7 +73,6 @@ def grade_evidence_node(
 
     llm = llm_client or LLMClient()
     graded_items: list[EvidenceItem] = []
-    is_sufficient: bool | None = None
 
     # Format all candidates into a structured list for itemized evaluation
     doc_blocks: list[str] = []
@@ -82,18 +90,25 @@ def grade_evidence_node(
         f"Hãy trả về JSON chấm điểm từng evidence_id theo định dạng đã yêu cầu:"
     )
 
+    trace = state.get("trace", {})
     try:
         res = llm.extract_structured(prompt=prompt, system_prompt=DOC_GRADER_SYSTEM_PROMPT)
-        evaluations: list[dict[str, Any]] = res.get("evaluations", [])
-        is_sufficient = parse_bool(res.get("is_sufficient"))
+    except Exception as exc:
+        logger.warning("Evidence grader failed: %s", exc)
+        record_node_error(trace, "grade_evidence", f"{type(exc).__name__}: {exc}")
+        res = {}
 
-        eval_map = {e.get("evidence_id", ""): e for e in evaluations if isinstance(e, dict)}
+    raw_evaluations = res.get("evaluations")
+    evaluations = raw_evaluations if isinstance(raw_evaluations, list) else []
+    eval_map = {e.get("evidence_id", ""): e for e in evaluations if isinstance(e, dict)}
+    is_sufficient = parse_bool(res.get("is_sufficient"))
 
+    if eval_map:
         for item in retrieved:
             eval_data = eval_map.get(item.evidence_id)
             if eval_data:
                 should_keep = parse_bool(eval_data.get("keep")) is True
-                llm_score = float(eval_data.get("score", item.score))
+                llm_score = _score_or(eval_data.get("score"), item.score)
                 if should_keep and llm_score >= 0.50:
                     item.score = round(max(item.score, llm_score), 3)
                     graded_items.append(item)
@@ -103,16 +118,13 @@ def grade_evidence_node(
                 # Fallback if specific ID was omitted by LLM output
                 if item.score >= 0.76:
                     graded_items.append(item)
+    elif not trace.get("node_errors"):
+        record_node_error(trace, "grade_evidence", "no usable evaluations")
 
-        # Relevant evidence is not enough: it must also answer the question.
-        should_abstain = not graded_items or is_sufficient is False
+    # Similarity cannot tell answerable questions from traps, so without a grader
+    # verdict nothing passes. Relevant evidence must also answer the question.
+    should_abstain = not graded_items or is_sufficient is False
 
-    except Exception as exc:
-        logger.warning("Error in Two-Tier Granular-Holistic Grader: %s. Using heuristic fallback.", exc)
-        graded_items = [it for it in retrieved if it.score >= 0.74]
-        should_abstain = len(graded_items) == 0
-
-    trace = state.get("trace", {})
     trace["graded_count"] = len(graded_items)
     trace["filtered_count"] = len(retrieved) - len(graded_items)
     trace["is_sufficient"] = is_sufficient

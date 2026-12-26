@@ -47,7 +47,7 @@ class MemoryManager:
         answer: str,
         citations: list[Any],
         retrieval: dict[str, Any],
-        cache_key: str,
+        cache_key: str | None,
         case_facts: dict[str, Any] | None = None,
         abstained: bool = False,
     ) -> None:
@@ -78,8 +78,8 @@ class MemoryManager:
                 )
                 self.episodic.record_episode(episode)
 
-        # 3. Semantic Memory (Store verified QA pairs)
-        if not abstained and citations:
+        # 3. Semantic Memory (Store verified QA pairs unless the answer must not be shared)
+        if cache_key and not abstained and citations:
             self.semantic.store_verified_qa(
                 normalized_question=question,
                 answer=answer,

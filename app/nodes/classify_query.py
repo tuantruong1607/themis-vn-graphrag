@@ -9,6 +9,7 @@ from typing import Any
 from app.core.llm import LLMClient
 from app.prompts import QUERY_CLASSIFIER_SYSTEM_PROMPT
 from app.state import GraphState
+from app.utils.trace import record_node_error
 
 logger = logging.getLogger("app.nodes.classify_query")
 
@@ -73,6 +74,9 @@ def classify_query_node(state: GraphState, llm_client: LLMClient | None = None) 
     prompt = f"Câu hỏi: {query}\n\nPhân loại JSON:"
     res = llm.extract_structured(prompt=prompt, system_prompt=QUERY_CLASSIFIER_SYSTEM_PROMPT)
 
+    trace = state.get("trace", {})
+    if "query_type" not in res:
+        record_node_error(trace, "classify_query", "no query type returned")
     q_type = str(res.get("query_type", "factoid")).strip().lower()
     if q_type not in {"factoid", "multi_hop", "structured_counting", "unknown"}:
         q_type = "factoid"
@@ -82,4 +86,5 @@ def classify_query_node(state: GraphState, llm_client: LLMClient | None = None) 
         "query_type": q_type,
         "requires_exact_number": requires_exact_number,
         "target_param_type": target_param_type,
+        "trace": trace,
     }

@@ -145,6 +145,32 @@ def test_semantic_memory():
         assert hit.retrieval["cached"] is True
 
 
+def test_record_turn_without_cache_key_stores_nothing_shared(tmp_path):
+    class DummyEmbedder:
+        def embed_query(self, text: str) -> list[float]:
+            return [1.0, 2.0]
+
+    db_path = tmp_path / "memory.db"
+    semantic = SemanticMemory(db_path=tmp_path / "cache.db", embedding_client=DummyEmbedder())
+    manager = MemoryManager(
+        short_term=ShortTermMemory(db_path=db_path),
+        long_term=LongTermMemory(db_path=db_path),
+        episodic=EpisodicMemory(db_path=db_path),
+        semantic=semantic,
+    )
+
+    manager.record_turn(
+        session_id="",
+        question="Điều này quy định gì?",
+        answer="Điều 42...",
+        citations=[CitationItem(evidence_id="sha256:abc")],
+        retrieval={"method": "vector"},
+        cache_key=None,
+    )
+
+    assert semantic.get_cache_stats()["total_cached_pairs"] == 0
+
+
 def test_legacy_cache_rows_are_ignored(tmp_path):
     class DummyEmbedder:
         def embed_query(self, text: str) -> list[float]:

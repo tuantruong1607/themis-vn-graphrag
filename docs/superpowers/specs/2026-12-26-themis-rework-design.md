@@ -52,6 +52,7 @@ crawl → hiệu lực → chunk → embed          nạp gói → Neo4j (vector
 ### Dữ liệu
 - Themis **không tự crawl hay chunk**. Nó nạp gói parquet do kho văn bản luật xuất: chunk theo Khoản, prefix, `valid_from/valid_to`, Điều cha, embedding BGE-M3 dense và sparse, văn bản, quan hệ giữa văn bản.
 - Phạm vi môi trường, lõi dự kiến: 72/2020/QH14, 08/2022/NĐ-CP, 05/2025/NĐ-CP, 45/2022/NĐ-CP, 02/2022/TT-BTNMT, 07/2025/TT-BTNMT. Cần đối chiếu danh sách này với nguồn chính thức.
+- Gói chỉ gồm văn bản quy phạm từ nguồn được phép công khai. Khi nạp, từ chối chunk không ghi nguồn hoặc nguồn chỉ cho dùng nội bộ.
 - Tài liệu và code của Themis chỉ mô tả định dạng gói, không mô tả bên trong kho nguồn.
 
 ### Embedding

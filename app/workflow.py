@@ -154,7 +154,6 @@ def run_workflow(
     use_cache: bool = True,
 ) -> QueryResponse:
     """Execute the legal QA workflow with Short-Term, Long-Term, Episodic, and Semantic memory."""
-    cache_key = f"{PIPELINE_VERSION}:{retrieval_mode}"
     mem = get_memory_manager()
 
     # Load context from Short-Term, Long-Term, and Episodic memory
@@ -162,8 +161,12 @@ def run_workflow(
     resolved_history = chat_history or mem_ctx.get("chat_history", "")
     active_facts = mem_ctx.get("case_facts", {})
 
+    # The cache is shared by all users, so answers that depend on a conversation stay out.
+    shareable = not resolved_history and not active_facts
+    cache_key = f"{PIPELINE_VERSION}:{retrieval_mode}:{top_k}" if shareable else None
+
     # 1. Semantic Memory: Check Verified QA Cache
-    if use_cache and not resolved_history:
+    if use_cache and cache_key:
         cached_resp = mem.semantic.lookup(question, cache_key)
         if cached_resp:
             if session_id:

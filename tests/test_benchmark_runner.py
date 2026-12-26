@@ -53,7 +53,7 @@ class Judge:
 
 @pytest.fixture
 def run(tmp_path):
-    def _run(execute, judge=None, cases=CASES, commit="c1", modes=MODES):
+    def _run(execute, judge=None, cases=CASES, commit="c1", modes=MODES, llm="m1"):
         return run_benchmark(
             cases=cases,
             modes=modes,
@@ -62,6 +62,7 @@ def run(tmp_path):
             judge=judge or Judge({"faithfulness": 0.5, "relevance": 0.5}),
             checkpoint=tmp_path / "ck.json",
             commit=commit,
+            settings={"llm_model": llm},
         )
 
     return _run
@@ -122,7 +123,7 @@ def test_checkpoint_resumes_same_run(run):
     assert second["summary"] == first["summary"]
 
 
-@pytest.mark.parametrize("change", ["questions", "commit", "modes"])
+@pytest.mark.parametrize("change", ["questions", "commit", "modes", "model"])
 def test_checkpoint_ignored_when_run_changes(run, change):
     run(Execute())
     execute = Execute()
@@ -132,6 +133,8 @@ def test_checkpoint_ignored_when_run_changes(run, change):
         cases[0]["evidence_ids"] = ["b"]
     elif change == "commit":
         kwargs["commit"] = "c2"
+    elif change == "model":
+        kwargs["llm"] = "m2"
     else:
         kwargs["modes"] = ["vector"]
     run(execute, cases=cases, **kwargs)
@@ -160,3 +163,9 @@ def test_report_flags_incomplete_run(run):
 
 def test_complete_report_has_no_warning(run):
     assert "CHƯA HOÀN TẤT" not in render_report(run(Execute()))
+
+
+def test_report_names_the_measured_model(run):
+    result = run(Execute(), llm="gpt-test")
+    assert result["metadata"]["settings"] == {"llm_model": "gpt-test"}
+    assert "gpt-test" in render_report(result)

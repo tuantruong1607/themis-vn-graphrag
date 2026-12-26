@@ -43,6 +43,8 @@ def render_report(run: dict[str, Any]) -> str:
     lines += [
         f"- Thời điểm: `{meta['evaluated_at']}`",
         f"- Commit: `{meta['commit']}` · pipeline `{meta['pipeline_version']}`",
+        "- Cấu hình (LLM trả lời cũng là LLM chấm): "
+        + ", ".join(f"{k}=`{v}`" for k, v in meta["settings"].items()),
         f"- Bộ câu hỏi: {meta['n_questions']} câu, SHA-256 `{meta['questions_sha256']}`",
         f"- top_k: {meta['top_k']}",
         "",

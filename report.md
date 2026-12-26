@@ -66,8 +66,10 @@ Chưa có số liệu cho phiên bản hiện tại. Kết quả sẽ do `python
 
 Bản trước của báo cáo này công bố điểm faithfulness, relevance, context precision/recall, tỷ lệ từ chối an toàn và rò rỉ PII. Các số đó đã được gỡ:
 
-- Faithfulness và relevance đo trên bộ câu hỏi cũ, có thể gồm điểm mặc định khi giám khảo LLM lỗi, và câu từ chối được tính điểm tối đa.
-- Các số còn lại không có file kết quả nào trong repo chứng minh.
+- **Faithfulness 97.5% và relevance 94.0%** đo trên bộ câu hỏi cũ. 28/60 câu có đúng cặp điểm 0.95 và 0.90, trùng với điểm mặc định của script và điểm mẫu trong prompt giám khảo, nên không đáng tin.
+- **Context precision 88.5% và recall 92.0%** trái với kết quả đã lưu trong báo cáo RAGAS cũ: 31.0% và 32.5%.
+- **Từ chối an toàn 85–90%** trái với các kết quả đã lưu: 65.0% (answer eval) và 30.0% (RAGAS).
+- **Rò rỉ PII 0%** và cột baseline vector-only không có file kết quả nào trong repo chứng minh.
 
 Báo cáo cũ được giữ tại `evaluation/reports/archive/`.
 

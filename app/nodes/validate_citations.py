@@ -11,6 +11,7 @@ from app.prompts import HALLUCINATION_GRADER_SYSTEM_PROMPT
 from app.schemas import CitationItem
 from app.state import GraphState
 from app.utils.parsing import parse_bool
+from app.utils.trace import record_node_error
 
 logger = logging.getLogger("app.nodes.validate_citations")
 
@@ -101,12 +102,17 @@ def validate_citations_node(
     res = llm.extract_structured(prompt=prompt, system_prompt=HALLUCINATION_GRADER_SYSTEM_PROMPT)
 
     # Only an explicit confirmation passes: an unreadable verdict is not a check.
-    if parse_bool(res.get("grounded")) is not True:
+    grounded = parse_bool(res.get("grounded"))
+    trace = state.get("trace", {})
+    if grounded is None:
+        record_node_error(trace, "validate_citations", "unreadable groundedness verdict")
+    if grounded is not True:
         logger.warning("Validate node: groundedness not confirmed by grader -> triggering abstain")
         return {
             "citations": [],
             "grounded": False,
             "should_abstain": True,
+            "trace": trace,
         }
 
     logger.info("Validate node: citations passed and groundedness confirmed.")

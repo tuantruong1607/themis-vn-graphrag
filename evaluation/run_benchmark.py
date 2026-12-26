@@ -3,8 +3,8 @@
     python -m evaluation.run_benchmark --modes vector vector_cypher
 
 The first mode is the reference that deltas are computed against. A run resumes
-from its checkpoint only while questions, modes, top_k, pipeline version and
-commit are unchanged; failed cases are retried.
+from its checkpoint only while questions, modes, top_k, pipeline version,
+commit and model settings are unchanged; failed cases are retried.
 """
 
 from __future__ import annotations
@@ -22,6 +22,7 @@ from typing import Any
 
 import numpy as np
 
+from app.config import get_settings
 from app.workflow import PIPELINE_VERSION, execute_pipeline
 from evaluation.metrics import bootstrap_ci, citation_scores, judge_answer, paired_delta
 from evaluation.report import render_report
@@ -149,10 +150,14 @@ def run_benchmark(
     judge: Callable,
     checkpoint: Path,
     commit: str,
+    settings: dict[str, Any],
 ) -> dict[str, Any]:
-    """Run every mode on every question and summarize what was measured."""
+    """Run every mode on every question and summarize what was measured.
+
+    ``settings`` holds configuration the commit does not cover, such as model names.
+    """
     questions_sha256 = _sha256(cases)
-    run_key = _sha256([questions_sha256, modes, top_k, PIPELINE_VERSION, commit])
+    run_key = _sha256([questions_sha256, modes, top_k, PIPELINE_VERSION, commit, settings])
     results = _load_checkpoint(checkpoint, run_key)
 
     for idx, case in enumerate(cases, start=1):
@@ -163,6 +168,9 @@ def run_benchmark(
             logger.info("[%d/%d] row %s, %s", idx, len(cases), case["row_id"], mode)
             try:
                 state = execute(question=case["question"], retrieval_mode=mode, top_k=top_k)
+                node_errors = state["trace"].get("node_errors")
+                if node_errors:
+                    raise RuntimeError("; ".join(node_errors))
                 results[key] = _score_case(case, state, judge)
             except Exception as exc:
                 logger.exception("Row %s failed in mode %s", case["row_id"], mode)
@@ -179,6 +187,7 @@ def run_benchmark(
             "commit": commit,
             "questions_sha256": questions_sha256,
             "pipeline_version": PIPELINE_VERSION,
+            "settings": settings,
             "modes": modes,
             "top_k": top_k,
             "n_questions": len(cases),
@@ -216,6 +225,16 @@ def main() -> None:
     from app.core.llm import LLMClient
 
     llm = LLMClient()
+    config = get_settings()
+    settings = {
+        name: getattr(config, name)
+        for name in (
+            "llm_model",
+            "embedding_model",
+            "embedding_dimensions",
+            "corpus_record_end_exclusive",
+        )
+    }
     run = run_benchmark(
         cases=cases,
         modes=args.modes,
@@ -224,6 +243,7 @@ def main() -> None:
         judge=lambda question, answer, contexts: judge_answer(question, answer, contexts, llm),
         checkpoint=REPORTS / f"{name}_checkpoint.json",
         commit=commit,
+        settings=settings,
     )
     text = json.dumps(run, ensure_ascii=False, indent=2)
     (REPORTS / f"{name}.json").write_text(text, encoding="utf-8")
