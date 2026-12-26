@@ -15,7 +15,7 @@ Các câu hỏi pháp luật thường không nằm gọn trong một đoạn v�
 - phân biệt số liệu được quy định trực tiếp với số liệu được giao cho văn bản hướng dẫn;
 - cung cấp nguồn để người đọc tự kiểm tra.
 
-RAG dạng tìm kiếm vector đơn thuần thường lấy được các đoạn có từ ngữ tương tự nhưng thiếu bối cảnh cha-con hoặc quan hệ giữa các Điều luật. Themis bổ sung knowledge graph, reranking, bộ kiểm tra bằng chứng và cơ chế từ chối an toàn để xử lý các vấn đề này.
+RAG dạng tìm kiếm vector đơn thuần thường lấy được các đoạn có từ ngữ tương tự nhưng thiếu bối cảnh cha-con hoặc quan hệ giữa các Điều luật. Themis thử nghiệm knowledge graph và reranking cho vấn đề này, cùng bộ kiểm tra bằng chứng và cơ chế từ chối an toàn. Kết quả đo ở mục 5 cho thấy phần đồ thị hiện tại chưa cải thiện truy xuất.
 
 ## 3. Hệ thống hoạt động như thế nào?
 
@@ -23,11 +23,11 @@ Luồng xử lý chính gồm các bước:
 
 1. **Bảo vệ dữ liệu đầu vào:** nhận diện và che các thông tin như CCCD, số điện thoại, mã số thuế và email trước khi xử lý.
 2. **Hiểu câu hỏi:** chuẩn hóa tiếng Việt, nhận diện ý định và trích xuất các thông tin bối cảnh của vụ việc.
-3. **Tìm kiếm bằng chứng:** kết hợp tìm kiếm vector với dữ liệu đồ thị Neo4j. Đồ thị lưu quan hệ giữa văn bản, Chương, Điều, Khoản và các thực thể pháp lý.
-4. **Chọn bằng chứng tốt hơn:** mở rộng nhóm ứng viên, chấm điểm theo mức liên quan và ưu tiên kết quả đa dạng từ nhiều Điều luật.
+3. **Tìm kiếm bằng chứng:** mặc định dùng tìm kiếm vector trên Neo4j. Chế độ thử nghiệm mở rộng thêm bằng đồ thị, nơi lưu quan hệ giữa văn bản, Chương, Điều, Khoản và các thực thể pháp lý.
+4. **Xếp hạng lại (chỉ ở chế độ đồ thị):** mở rộng nhóm ứng viên, chấm điểm theo mức liên quan và ưu tiên kết quả đa dạng từ nhiều Điều luật.
 5. **Kiểm tra độ đủ của bằng chứng:** hệ thống đánh giá cả từng đoạn và toàn bộ nhóm đoạn, đặc biệt với câu hỏi cần nối nhiều bước.
 6. **Tạo câu trả lời:** LLM chỉ được sử dụng trên phần ngữ cảnh đã chọn, với yêu cầu trả về cấu trúc rõ ràng.
-7. **Xác thực trích dẫn:** kiểm tra evidence ID và nội dung nguồn. Nếu không đủ căn cứ, hệ thống trả lời theo hướng an toàn thay vì tự đoán.
+7. **Xác thực trích dẫn:** kiểm tra evidence ID và nội dung nguồn. Hệ thống từ chối khi câu trả lời không có trích dẫn, trích dẫn sai, hoặc bước kiểm tra không xác nhận được.
 
 ## 4. Các thành phần chính
 
@@ -37,7 +37,7 @@ Luồng xử lý chính gồm các bước:
 | **LangGraph** | Điều phối các bước hiểu câu hỏi, tìm kiếm, chấm điểm và tạo đáp án |
 | **Neo4j** | Lưu knowledge graph và vector index cho corpus pháp luật |
 | **OpenAI models** | Tạo embedding và sinh câu trả lời có cấu trúc |
-| **GraphReranker** | Xếp hạng lại kết quả, tăng liên kết chéo và độ đa dạng Điều luật |
+| **GraphReranker** | Xếp hạng lại kết quả ở chế độ đồ thị (thử nghiệm) |
 | **Memory manager** | Duy trì ngữ cảnh hội thoại và hồ sơ vụ việc |
 | **PII scrubber** | Bảo vệ thông tin cá nhân ở lớp đầu vào |
 | **Next.js demo** | Giao diện hỏi đáp, xem evidence, workbench và trạng thái hệ thống |
@@ -45,30 +45,31 @@ Luồng xử lý chính gồm các bước:
 
 ## 5. Kết quả benchmark
 
-Kết quả dưới đây là phép đo nội bộ trên **60 Golden Cases**, gồm 20 câu hỏi factoid, 20 câu hỏi multi-hop và 20 câu hỏi không thể trả lời từ corpus. Các con số dùng để so sánh các phiên bản của chính hệ thống, không phải chứng nhận cho mọi câu hỏi pháp luật.
+### 5.1. Truy xuất
 
-### 5.1. So sánh theo phiên bản
+Đo trên 40 câu có đáp án trong bộ 60 câu hiện tại (`evaluation/test_ids.json`), top-5. Nguồn: `evaluation/reports/retrieval_baseline_raw.json`.
 
-| Chỉ số | Baseline vector-only | GraphRAG trước tối ưu | Themis hiện tại |
+| Chỉ số | Vector | Vector + đồ thị | Chênh lệch (điểm %) |
 | --- | ---: | ---: | ---: |
-| Faithfulness | 62.0% | 85.0% | **97.5%** |
-| Answer relevance | 68.0% | 85.0% | **94.0%** |
-| Context precision | 58.0% | 84.75% | **88.5%** |
-| Context recall | 60.0% | 87.5% | **92.0%** |
-| Safe abstention trên câu hỏi bẫy | 35.0% | 65.0% | **85–90%** |
-| Trích dẫn giả | Thường xuyên | 0.0% | **0.0%** |
-| Độ đa dạng Top-5 theo Điều luật | 0% | 30% | **100%** |
-| Thời gian chấm bằng chứng | Không đo | ~5.2 giây | **~1.05 giây** |
-| Rò rỉ PII trong bộ kiểm thử | 100% | 100% | **0.0%** |
+| Hit@1 | **82.5%** | 10.0% | -72.5 |
+| Hit@5 | **95.0%** | 85.0% | -10.0 |
+| MRR | **0.879** | 0.402 | |
+| Đủ mọi căn cứ trong top-5 (20 câu multi-hop) | **80.0%** | 65.0% | -15.0 |
 
-### 5.2. Ý nghĩa của kết quả
+Mở rộng bằng đồ thị hiện **làm truy xuất kém đi**, nên vector là chế độ mặc định và chế độ đồ thị được ghi là thử nghiệm.
 
-- **Faithfulness 97.5%:** câu trả lời bám sát phần ngữ cảnh được truy xuất trong bộ kiểm thử.
-- **Answer relevance 94.0%:** nội dung trả lời tập trung đúng câu hỏi hơn so với baseline.
-- **Safe abstention 85–90%:** hệ thống thường nhận diện được câu hỏi yêu cầu con số nhưng corpus không có căn cứ tương ứng.
-- **Trích dẫn giả 0.0%:** các evidence ID trong bộ kiểm thử đều được xác thực thay vì để mô hình tự tạo nguồn.
-- **Đa dạng Top-5 100%:** kết quả không bị chiếm bởi nhiều Khoản thuộc cùng một Điều luật.
-- **~1.05 giây:** thời gian chấm bằng chứng giảm đáng kể sau khi chuyển sang đánh giá theo nhóm ngữ cảnh.
+### 5.2. Trả lời, trích dẫn và từ chối
+
+Chưa có số liệu cho phiên bản hiện tại. Kết quả sẽ do `python -m evaluation.run_benchmark` tạo ra, đo hai chế độ trên cùng câu hỏi, kèm khoảng tin cậy và số lượt lỗi.
+
+### 5.3. Đính chính
+
+Bản trước của báo cáo này công bố điểm faithfulness, relevance, context precision/recall, tỷ lệ từ chối an toàn và rò rỉ PII. Các số đó đã được gỡ:
+
+- Faithfulness và relevance đo trên bộ câu hỏi cũ, có thể gồm điểm mặc định khi giám khảo LLM lỗi, và câu từ chối được tính điểm tối đa.
+- Các số còn lại không có file kết quả nào trong repo chứng minh.
+
+Báo cáo cũ được giữ tại `evaluation/reports/archive/`.
 
 ## 6. Giao diện demo
 
@@ -100,7 +101,7 @@ Sau đó mở:
 
 ## 8. Kết luận
 
-Themis minh họa cách kết hợp RAG, knowledge graph và guardrails để xây dựng một hệ thống hỏi đáp pháp luật có thể giải thích và kiểm tra nguồn. Giá trị chính của dự án không chỉ nằm ở việc tạo câu trả lời, mà ở khả năng chỉ ra căn cứ, kiểm soát rủi ro bịa thông tin và chủ động từ chối khi bằng chứng chưa đủ.
+Themis là hệ thống hỏi đáp pháp luật ưu tiên khả năng kiểm chứng: chỉ ra căn cứ, từ chối khi bằng chứng chưa đủ và công bố cả kết quả không tốt. Bản đồ thị đầu tiên thua tìm kiếm vector; bước tiếp theo là làm lại trên toàn văn luật và chỉ bật đồ thị khi số đo chứng minh nó có ích. Xem [thiết kế làm lại](docs/superpowers/specs/2026-12-26-themis-rework-design.md).
 
 Xem hướng dẫn cài đặt và mã nguồn tại [README.md](README.md) và repository GitHub:
 

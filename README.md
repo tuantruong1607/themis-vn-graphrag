@@ -15,7 +15,7 @@ Themis is a research prototype for Vietnamese environmental-law questions. It co
 Legal QA is not only about generating a fluent answer. A useful answer must be traceable to the right legal text, disclose uncertainty and avoid inventing numbers or citations. Themis is designed around those constraints:
 
 - **Grounded answers** with evidence IDs and official-source metadata.
-- **Graph-aware retrieval** using Neo4j entities, relationships and article hierarchy.
+- **Measured retrieval**: vector search is the default; graph expansion over Neo4j is experimental and currently scores lower.
 - **Safe abstention** when the corpus does not support a reliable answer.
 - **Vietnamese PII protection** for identifiers, phone numbers and tax codes.
 - **Multi-turn memory** for session context and reusable case facts.
@@ -148,7 +148,22 @@ Run the test suite:
 pytest
 ```
 
-The repository also includes lightweight and RAGAS evaluation runners under `evaluation/`. Reported benchmark figures are research measurements on the included corpus, not a guarantee for every legal question.
+Retrieval on the 40 answerable golden questions ([raw results](evaluation/reports/retrieval_baseline_raw.json)):
+
+| Metric | Vector (default) | Vector + graph (experimental) |
+| --- | ---: | ---: |
+| Hit@1 | 82.5% | 10.0% |
+| Hit@5 | 95.0% | 85.0% |
+
+Graph expansion currently hurts retrieval. The [rework design](docs/superpowers/specs/2026-12-26-themis-rework-design.md) explains how it will be rebuilt and when it may become the default again.
+
+Measure answers, citations and abstention for both modes on the same questions (needs Neo4j and LLM credentials):
+
+```bash
+python -m evaluation.run_benchmark --modes vector vector_cypher
+```
+
+The report includes confidence intervals, failed calls and wrong refusals. Figures describe the included corpus, not every legal question.
 
 ## Security and responsible use
 
